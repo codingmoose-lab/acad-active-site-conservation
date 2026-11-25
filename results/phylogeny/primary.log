@@ -1,0 +1,167 @@
+IQ-TREE single-core version 3.1.4 for MacOS ARM 64-bit built Sep 10 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    Moose-2.local (SSE4.2, 16 GB RAM)
+Command: /opt/homebrew/bin/iqtree3 -s results/alignment/primary_aligned.fasta -m MFP -B 1000 -T 1 -seed 20260915 --prefix results/phylogeny/primary -redo
+Seed:    20260915 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Wed Sep 16 12:15:31 2026
+Kernel:  SSE2
+
+NOTE: Consider using the multicore version because your CPU has 10 cores!
+
+Reading alignment file results/alignment/primary_aligned.fasta ... Fasta format detected
+Reading fasta file: done in 0.000102997 secs using 82.53% CPU
+Alignment most likely contains protein sequences
+Constructing alignment: done in 0.000255108 secs using 61.54% CPU
+Alignment has 30 sequences with 423 columns, 399 distinct patterns
+356 parsimony-informative, 18 singleton sites, 49 constant sites
+              Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 1.81198e-05 secs using 44.15% CPU
+   1  SCAD__P16219    8.27%    passed     81.31%
+   2  SCAD__P15651    8.27%    passed     80.24%
+   3  SCAD__Q3ZBF6    8.27%    passed     68.40%
+   4  SCAD__Q07417    8.27%    passed     79.29%
+   5  SCAD__P79273    8.04%    passed     95.15%
+   6  SCAD__Q5RAS0    8.27%    passed     85.32%
+   7  MCAD__Q9VSA3    6.15%    passed     99.75%
+   8  MCAD__P08503    6.38%    passed     95.76%
+   9  MCAD__P45952    6.38%    passed     96.60%
+  10  MCAD__Q3SZB4    6.38%    passed     94.84%
+  11  MCAD__P11310    6.38%    passed     88.70%
+  12  MCAD__Q8HXY8    6.38%    passed     91.62%
+  13  MCAD__A5A6I0    6.38%    passed     88.14%
+  14  MCAD__P41367    6.38%    passed     78.24%
+  15  MCAD__Q22347    4.96%    passed     97.20%
+  16  MCAD__A8XNF0    4.49%    passed     97.99%
+  17  MCAD__A8WP91    4.73%    passed     97.79%
+  18  LCAD__P28330    5.44%    passed     35.75%
+  19  LCAD__P15650    5.44%    passed     96.99%
+  20  LCAD__P51174    5.44%    passed     83.96%
+  21  LCAD__Q60HI0    5.44%    passed     59.50%
+  22  LCAD__P79274    5.44%    passed     42.15%
+  23  IVD__P26440     6.86%    passed     63.76%
+  24  IVD__Q9SWG0     8.51%    passed     90.94%
+  25  IVD__Q9FS87     8.51%    passed     59.93%
+  26  IVD__Q9JHI5     6.86%    passed     78.98%
+  27  IVD__P12007     6.86%    passed     77.76%
+  28  IVD__Q3SZI8     6.86%    passed     38.48%
+  29  IVD__Q5RBD5     6.86%    passed     58.69%
+  30  IVD__Q75IM9     8.51%    passed     85.66%
+****  TOTAL           6.71%  0 sequences failed composition chi2 test (p-value<5%; df=19)
+Checking for duplicate sequences: done in 3.48091e-05 secs using 66.07% CPU
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.002 seconds
+Perform fast likelihood tree search using LG+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -7999.184
+Optimal log-likelihood: -7998.817
+Proportion of invariable sites: 0.029
+Gamma shape alpha: 1.993
+Parameters optimization took 1 rounds (0.096 sec)
+Time for fast ML tree search: 0.681 seconds
+
+NOTE: ModelFinder requires 20 MB RAM!
+ModelFinder will test up to 1232 protein models (sample size: 423 epsilon: 0.100) ...
+Akaike Information Criterion:           LG+G4
+Corrected Akaike Information Criterion: LG+G4
+Bayesian Information Criterion:         LG+G4
+Best-fit model: LG+G4 chosen according to BIC
+
+All model information printed to results/phylogeny/primary.model.gz
+CPU time for ModelFinder: 34.658 seconds (0h:0m:34s)
+Wall-clock time for ModelFinder: 34.735 seconds (0h:0m:34s)
+Generating 1000 samples for ultrafast bootstrap (seed: 20260915)...
+
+NOTE: 9 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -7998.973
+2. Current log-likelihood: -7998.501
+Optimal log-likelihood: -7998.498
+Gamma shape alpha: 1.687
+Parameters optimization took 2 rounds (0.179 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.0699449 secs using 99.83% CPU
+Computing ML distances took 0.069980 sec (of wall-clock time) 0.069853 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 1.78814e-05 secs using 67.11% CPU
+Constructing RapidNJ tree: done in 3.09944e-05 secs using 80.66% CPU
+Computing RapidNJ tree took 0.000063 sec (of wall-clock time) 0.000044 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -7999.981
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.161 second
+Computing log-likelihood of 98 initial trees ... 2.803 seconds
+Current best score: -7998.498
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -7998.498
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 2: -7995.130
+Iteration 10 / LogL: -7998.608 / Time: 0h:0m:42s
+Iteration 20 / LogL: -8030.327 / Time: 0h:0m:47s
+Finish initializing candidate tree set (9)
+Current best tree score: -7995.130 / CPU time: 12.259
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Estimate model parameters (epsilon = 0.100)
+UPDATE BEST LOG-LIKELIHOOD: -7995.098
+Iteration 30 / LogL: -7995.228 / Time: 0h:0m:54s (0h:0m:48s left)
+Iteration 40 / LogL: -7995.158 / Time: 0h:0m:59s (0h:0m:39s left)
+Iteration 50 / LogL: -7997.125 / Time: 0h:1m:5s (0h:0m:32s left)
+Log-likelihood cutoff on original alignment: -8032.590
+Iteration 60 / LogL: -7995.236 / Time: 0h:1m:11s (0h:0m:26s left)
+Iteration 70 / LogL: -7995.537 / Time: 0h:1m:16s (0h:0m:19s left)
+Iteration 80 / LogL: -7995.294 / Time: 0h:1m:22s (0h:0m:13s left)
+Iteration 90 / LogL: -7996.380 / Time: 0h:1m:28s (0h:0m:7s left)
+Iteration 100 / LogL: -7995.409 / Time: 0h:1m:34s (0h:0m:1s left)
+Log-likelihood cutoff on original alignment: -8032.590
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.998
+TREE SEARCH COMPLETED AFTER 103 ITERATIONS / Time: 0h:1m:36s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -7995.098
+Optimal log-likelihood: -7995.098
+Gamma shape alpha: 1.707
+Parameters optimization took 1 rounds (0.086 sec)
+BEST SCORE FOUND : -7995.098
+Creating bootstrap support values...
+Split supports printed to NEXUS file results/phylogeny/primary.splits.nex
+Total tree length: 5.691
+
+Total number of iterations: 103
+CPU time used for tree search: 61.037 sec (0h:1m:1s)
+Wall-clock time used for tree search: 61.154 sec (0h:1m:1s)
+Total CPU time used: 96.324 sec (0h:1m:36s)
+Total wall-clock time used: 96.524 sec (0h:1m:36s)
+
+Computing bootstrap consensus tree...
+Reading input file results/phylogeny/primary.splits.nex...
+30 taxa and 102 splits.
+Consensus tree written to results/phylogeny/primary.contree
+Reading input trees file results/phylogeny/primary.contree
+Log-likelihood of consensus tree: -7995.177
+
+Analysis results written to: 
+  IQ-TREE report:                results/phylogeny/primary.iqtree
+  Maximum-likelihood tree:       results/phylogeny/primary.treefile
+  Likelihood distances:          results/phylogeny/primary.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          results/phylogeny/primary.splits.nex
+  Consensus tree:                results/phylogeny/primary.contree
+  Screen log file:               results/phylogeny/primary.log
+
+Date and Time: Wed Sep 16 12:17:08 2026

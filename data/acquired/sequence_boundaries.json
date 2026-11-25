@@ -1,0 +1,1118 @@
+{
+  "manual_boundary_check_required": false,
+  "record_count": 30,
+  "records": [
+    {
+      "accession": "P16219",
+      "analysis_end_uniprot": 412,
+      "analysis_start_uniprot": 25,
+      "boundary_source": "exact_transit_peptide",
+      "group_id": "SCAD",
+      "manual_boundary_check": false,
+      "organism": {
+        "common_name": "Human",
+        "lineage": [
+          "Eukaryota",
+          "Metazoa",
+          "Chordata",
+          "Craniata",
+          "Vertebrata",
+          "Euteleostomi",
+          "Mammalia",
+          "Eutheria",
+          "Euarchontoglires",
+          "Primates",
+          "Haplorrhini",
+          "Catarrhini",
+          "Hominidae",
+          "Homo"
+        ],
+        "scientific_name": "Homo sapiens",
+        "taxon_id": 9606
+      },
+      "protein_name": "Short-chain specific acyl-CoA dehydrogenase, mitochondrial",
+      "sequence_length": 412,
+      "transit_peptide": {
+        "description": "Mitochondrion",
+        "end": 24,
+        "start": 1
+      }
+    },
+    {
+      "accession": "P15651",
+      "analysis_end_uniprot": 412,
+      "analysis_start_uniprot": 25,
+      "boundary_source": "exact_transit_peptide",
+      "group_id": "SCAD",
+      "manual_boundary_check": false,
+      "organism": {
+        "common_name": "Rat",
+        "lineage": [
+          "Eukaryota",
+          "Metazoa",
+          "Chordata",
+          "Craniata",
+          "Vertebrata",
+          "Euteleostomi",
+          "Mammalia",
+          "Eutheria",
+          "Euarchontoglires",
+          "Glires",
+          "Rodentia",
+          "Myomorpha",
+          "Muroidea",
+          "Muridae",
+          "Murinae",
+          "Rattus"
+        ],
+        "scientific_name": "Rattus norvegicus",
+        "taxon_id": 10116
+      },
+      "protein_name": "Short-chain specific acyl-CoA dehydrogenase, mitochondrial",
+      "sequence_length": 412,
+      "transit_peptide": {
+        "description": "Mitochondrion",
+        "end": 24,
+        "start": 1
+      }
+    },
+    {
+      "accession": "Q3ZBF6",
+      "analysis_end_uniprot": 412,
+      "analysis_start_uniprot": 25,
+      "boundary_source": "exact_transit_peptide",
+      "group_id": "SCAD",
+      "manual_boundary_check": false,
+      "organism": {
+        "common_name": "Bovine",
+        "lineage": [
+          "Eukaryota",
+          "Metazoa",
+          "Chordata",
+          "Craniata",
+          "Vertebrata",
+          "Euteleostomi",
+          "Mammalia",
+          "Eutheria",
+          "Laurasiatheria",
+          "Artiodactyla",
+          "Ruminantia",
+          "Pecora",
+          "Bovidae",
+          "Bovinae",
+          "Bos"
+        ],
+        "scientific_name": "Bos taurus",
+        "taxon_id": 9913
+      },
+      "protein_name": "Short-chain specific acyl-CoA dehydrogenase, mitochondrial",
+      "sequence_length": 412,
+      "transit_peptide": {
+        "description": "Mitochondrion",
+        "end": 24,
+        "start": 1
+      }
+    },
+    {
+      "accession": "Q07417",
+      "analysis_end_uniprot": 412,
+      "analysis_start_uniprot": 25,
+      "boundary_source": "exact_transit_peptide",
+      "group_id": "SCAD",
+      "manual_boundary_check": false,
+      "organism": {
+        "common_name": "Mouse",
+        "lineage": [
+          "Eukaryota",
+          "Metazoa",
+          "Chordata",
+          "Craniata",
+          "Vertebrata",
+          "Euteleostomi",
+          "Mammalia",
+          "Eutheria",
+          "Euarchontoglires",
+          "Glires",
+          "Rodentia",
+          "Myomorpha",
+          "Muroidea",
+          "Muridae",
+          "Murinae",
+          "Mus",
+          "Mus"
+        ],
+        "scientific_name": "Mus musculus",
+        "taxon_id": 10090
+      },
+      "protein_name": "Short-chain specific acyl-CoA dehydrogenase, mitochondrial",
+      "sequence_length": 412,
+      "transit_peptide": {
+        "description": "Mitochondrion",
+        "end": 24,
+        "start": 1
+      }
+    },
+    {
+      "accession": "P79273",
+      "analysis_end_uniprot": 413,
+      "analysis_start_uniprot": 25,
+      "boundary_source": "exact_transit_peptide",
+      "group_id": "SCAD",
+      "manual_boundary_check": false,
+      "organism": {
+        "common_name": "Pig",
+        "lineage": [
+          "Eukaryota",
+          "Metazoa",
+          "Chordata",
+          "Craniata",
+          "Vertebrata",
+          "Euteleostomi",
+          "Mammalia",
+          "Eutheria",
+          "Laurasiatheria",
+          "Artiodactyla",
+          "Suina",
+          "Suidae",
+          "Sus"
+        ],
+        "scientific_name": "Sus scrofa",
+        "taxon_id": 9823
+      },
+      "protein_name": "Short-chain specific acyl-CoA dehydrogenase, mitochondrial",
+      "sequence_length": 413,
+      "transit_peptide": {
+        "description": "Mitochondrion",
+        "end": 24,
+        "start": 1
+      }
+    },
+    {
+      "accession": "Q5RAS0",
+      "analysis_end_uniprot": 412,
+      "analysis_start_uniprot": 25,
+      "boundary_source": "exact_transit_peptide",
+      "group_id": "SCAD",
+      "manual_boundary_check": false,
+      "organism": {
+        "common_name": "Sumatran orangutan",
+        "lineage": [
+          "Eukaryota",
+          "Metazoa",
+          "Chordata",
+          "Craniata",
+          "Vertebrata",
+          "Euteleostomi",
+          "Mammalia",
+          "Eutheria",
+          "Euarchontoglires",
+          "Primates",
+          "Haplorrhini",
+          "Catarrhini",
+          "Hominidae",
+          "Pongo"
+        ],
+        "scientific_name": "Pongo abelii",
+        "taxon_id": 9601
+      },
+      "protein_name": "Short-chain specific acyl-CoA dehydrogenase, mitochondrial",
+      "sequence_length": 412,
+      "transit_peptide": {
+        "description": "Mitochondrion",
+        "end": 24,
+        "start": 1
+      }
+    },
+    {
+      "accession": "Q9VSA3",
+      "analysis_end_uniprot": 419,
+      "analysis_start_uniprot": 23,
+      "boundary_source": "exact_transit_peptide",
+      "group_id": "MCAD",
+      "manual_boundary_check": false,
+      "organism": {
+        "common_name": "Fruit fly",
+        "lineage": [
+          "Eukaryota",
+          "Metazoa",
+          "Ecdysozoa",
+          "Arthropoda",
+          "Altocrustacea",
+          "Allotriocarida",
+          "Hexapoda",
+          "Insecta",
+          "Pterygota",
+          "Neoptera",
+          "Eumetabola",
+          "Endopterygota",
+          "Aparaglossata",
+          "Panorpida",
+          "Diptera",
+          "Brachycera",
+          "Muscomorpha",
+          "Ephydroidea",
+          "Drosophilidae",
+          "Drosophila",
+          "Sophophora"
+        ],
+        "scientific_name": "Drosophila melanogaster",
+        "taxon_id": 7227
+      },
+      "protein_name": "Medium-chain specific acyl-CoA dehydrogenase, mitochondrial",
+      "sequence_length": 419,
+      "transit_peptide": {
+        "description": "Mitochondrion",
+        "end": 22,
+        "start": 1
+      }
+    },
+    {
+      "accession": "P08503",
+      "analysis_end_uniprot": 421,
+      "analysis_start_uniprot": 26,
+      "boundary_source": "exact_transit_peptide",
+      "group_id": "MCAD",
+      "manual_boundary_check": false,
+      "organism": {
+        "common_name": "Rat",
+        "lineage": [
+          "Eukaryota",
+          "Metazoa",
+          "Chordata",
+          "Craniata",
+          "Vertebrata",
+          "Euteleostomi",
+          "Mammalia",
+          "Eutheria",
+          "Euarchontoglires",
+          "Glires",
+          "Rodentia",
+          "Myomorpha",
+          "Muroidea",
+          "Muridae",
+          "Murinae",
+          "Rattus"
+        ],
+        "scientific_name": "Rattus norvegicus",
+        "taxon_id": 10116
+      },
+      "protein_name": "Medium-chain specific acyl-CoA dehydrogenase, mitochondrial",
+      "sequence_length": 421,
+      "transit_peptide": {
+        "description": "Mitochondrion",
+        "end": 25,
+        "start": 1
+      }
+    },
+    {
+      "accession": "P45952",
+      "analysis_end_uniprot": 421,
+      "analysis_start_uniprot": 26,
+      "boundary_source": "exact_transit_peptide",
+      "group_id": "MCAD",
+      "manual_boundary_check": false,
+      "organism": {
+        "common_name": "Mouse",
+        "lineage": [
+          "Eukaryota",
+          "Metazoa",
+          "Chordata",
+          "Craniata",
+          "Vertebrata",
+          "Euteleostomi",
+          "Mammalia",
+          "Eutheria",
+          "Euarchontoglires",
+          "Glires",
+          "Rodentia",
+          "Myomorpha",
+          "Muroidea",
+          "Muridae",
+          "Murinae",
+          "Mus",
+          "Mus"
+        ],
+        "scientific_name": "Mus musculus",
+        "taxon_id": 10090
+      },
+      "protein_name": "Medium-chain specific acyl-CoA dehydrogenase, mitochondrial",
+      "sequence_length": 421,
+      "transit_peptide": {
+        "description": "Mitochondrion",
+        "end": 25,
+        "start": 1
+      }
+    },
+    {
+      "accession": "Q3SZB4",
+      "analysis_end_uniprot": 421,
+      "analysis_start_uniprot": 26,
+      "boundary_source": "exact_transit_peptide",
+      "group_id": "MCAD",
+      "manual_boundary_check": false,
+      "organism": {
+        "common_name": "Bovine",
+        "lineage": [
+          "Eukaryota",
+          "Metazoa",
+          "Chordata",
+          "Craniata",
+          "Vertebrata",
+          "Euteleostomi",
+          "Mammalia",
+          "Eutheria",
+          "Laurasiatheria",
+          "Artiodactyla",
+          "Ruminantia",
+          "Pecora",
+          "Bovidae",
+          "Bovinae",
+          "Bos"
+        ],
+        "scientific_name": "Bos taurus",
+        "taxon_id": 9913
+      },
+      "protein_name": "Medium-chain specific acyl-CoA dehydrogenase, mitochondrial",
+      "sequence_length": 421,
+      "transit_peptide": {
+        "description": "Mitochondrion",
+        "end": 25,
+        "start": 1
+      }
+    },
+    {
+      "accession": "P11310",
+      "analysis_end_uniprot": 421,
+      "analysis_start_uniprot": 26,
+      "boundary_source": "exact_transit_peptide",
+      "group_id": "MCAD",
+      "manual_boundary_check": false,
+      "organism": {
+        "common_name": "Human",
+        "lineage": [
+          "Eukaryota",
+          "Metazoa",
+          "Chordata",
+          "Craniata",
+          "Vertebrata",
+          "Euteleostomi",
+          "Mammalia",
+          "Eutheria",
+          "Euarchontoglires",
+          "Primates",
+          "Haplorrhini",
+          "Catarrhini",
+          "Hominidae",
+          "Homo"
+        ],
+        "scientific_name": "Homo sapiens",
+        "taxon_id": 9606
+      },
+      "protein_name": "Medium-chain specific acyl-CoA dehydrogenase, mitochondrial",
+      "sequence_length": 421,
+      "transit_peptide": {
+        "description": "Mitochondrion",
+        "end": 25,
+        "start": 1
+      }
+    },
+    {
+      "accession": "Q8HXY8",
+      "analysis_end_uniprot": 421,
+      "analysis_start_uniprot": 26,
+      "boundary_source": "exact_transit_peptide",
+      "group_id": "MCAD",
+      "manual_boundary_check": false,
+      "organism": {
+        "common_name": "Crab-eating macaque",
+        "lineage": [
+          "Eukaryota",
+          "Metazoa",
+          "Chordata",
+          "Craniata",
+          "Vertebrata",
+          "Euteleostomi",
+          "Mammalia",
+          "Eutheria",
+          "Euarchontoglires",
+          "Primates",
+          "Haplorrhini",
+          "Catarrhini",
+          "Cercopithecidae",
+          "Cercopithecinae",
+          "Macaca"
+        ],
+        "scientific_name": "Macaca fascicularis",
+        "taxon_id": 9541
+      },
+      "protein_name": "Medium-chain specific acyl-CoA dehydrogenase, mitochondrial",
+      "sequence_length": 421,
+      "transit_peptide": {
+        "description": "Mitochondrion",
+        "end": 25,
+        "start": 1
+      }
+    },
+    {
+      "accession": "A5A6I0",
+      "analysis_end_uniprot": 421,
+      "analysis_start_uniprot": 26,
+      "boundary_source": "exact_transit_peptide",
+      "group_id": "MCAD",
+      "manual_boundary_check": false,
+      "organism": {
+        "common_name": "Chimpanzee",
+        "lineage": [
+          "Eukaryota",
+          "Metazoa",
+          "Chordata",
+          "Craniata",
+          "Vertebrata",
+          "Euteleostomi",
+          "Mammalia",
+          "Eutheria",
+          "Euarchontoglires",
+          "Primates",
+          "Haplorrhini",
+          "Catarrhini",
+          "Hominidae",
+          "Pan"
+        ],
+        "scientific_name": "Pan troglodytes",
+        "taxon_id": 9598
+      },
+      "protein_name": "Medium-chain specific acyl-CoA dehydrogenase, mitochondrial",
+      "sequence_length": 421,
+      "transit_peptide": {
+        "description": "Mitochondrion",
+        "end": 25,
+        "start": 1
+      }
+    },
+    {
+      "accession": "P41367",
+      "analysis_end_uniprot": 421,
+      "analysis_start_uniprot": 26,
+      "boundary_source": "exact_transit_peptide",
+      "group_id": "MCAD",
+      "manual_boundary_check": false,
+      "organism": {
+        "common_name": "Pig",
+        "lineage": [
+          "Eukaryota",
+          "Metazoa",
+          "Chordata",
+          "Craniata",
+          "Vertebrata",
+          "Euteleostomi",
+          "Mammalia",
+          "Eutheria",
+          "Laurasiatheria",
+          "Artiodactyla",
+          "Suina",
+          "Suidae",
+          "Sus"
+        ],
+        "scientific_name": "Sus scrofa",
+        "taxon_id": 9823
+      },
+      "protein_name": "Medium-chain specific acyl-CoA dehydrogenase, mitochondrial",
+      "sequence_length": 421,
+      "transit_peptide": {
+        "description": "Mitochondrion",
+        "end": 25,
+        "start": 1
+      }
+    },
+    {
+      "accession": "Q22347",
+      "analysis_end_uniprot": 417,
+      "analysis_start_uniprot": 16,
+      "boundary_source": "exact_transit_peptide",
+      "group_id": "MCAD",
+      "manual_boundary_check": false,
+      "organism": {
+        "common_name": null,
+        "lineage": [
+          "Eukaryota",
+          "Metazoa",
+          "Ecdysozoa",
+          "Nematoda",
+          "Chromadorea",
+          "Rhabditida",
+          "Rhabditina",
+          "Rhabditomorpha",
+          "Rhabditoidea",
+          "Rhabditidae",
+          "Peloderinae",
+          "Caenorhabditis"
+        ],
+        "scientific_name": "Caenorhabditis elegans",
+        "taxon_id": 6239
+      },
+      "protein_name": "Probable medium-chain specific acyl-CoA dehydrogenase 10, mitochondrial",
+      "sequence_length": 417,
+      "transit_peptide": {
+        "description": "Mitochondrion",
+        "end": 15,
+        "start": 1
+      }
+    },
+    {
+      "accession": "A8XNF0",
+      "analysis_end_uniprot": 417,
+      "analysis_start_uniprot": 14,
+      "boundary_source": "exact_transit_peptide",
+      "group_id": "MCAD",
+      "manual_boundary_check": false,
+      "organism": {
+        "common_name": null,
+        "lineage": [
+          "Eukaryota",
+          "Metazoa",
+          "Ecdysozoa",
+          "Nematoda",
+          "Chromadorea",
+          "Rhabditida",
+          "Rhabditina",
+          "Rhabditomorpha",
+          "Rhabditoidea",
+          "Rhabditidae",
+          "Peloderinae",
+          "Caenorhabditis"
+        ],
+        "scientific_name": "Caenorhabditis briggsae",
+        "taxon_id": 6238
+      },
+      "protein_name": "Probable medium-chain specific acyl-CoA dehydrogenase 1, mitochondrial",
+      "sequence_length": 417,
+      "transit_peptide": {
+        "description": "Mitochondrion",
+        "end": 13,
+        "start": 1
+      }
+    },
+    {
+      "accession": "A8WP91",
+      "analysis_end_uniprot": 408,
+      "analysis_start_uniprot": 6,
+      "boundary_source": "exact_transit_peptide",
+      "group_id": "MCAD",
+      "manual_boundary_check": false,
+      "organism": {
+        "common_name": null,
+        "lineage": [
+          "Eukaryota",
+          "Metazoa",
+          "Ecdysozoa",
+          "Nematoda",
+          "Chromadorea",
+          "Rhabditida",
+          "Rhabditina",
+          "Rhabditomorpha",
+          "Rhabditoidea",
+          "Rhabditidae",
+          "Peloderinae",
+          "Caenorhabditis"
+        ],
+        "scientific_name": "Caenorhabditis briggsae",
+        "taxon_id": 6238
+      },
+      "protein_name": "Probable medium-chain specific acyl-CoA dehydrogenase 2, mitochondrial",
+      "sequence_length": 408,
+      "transit_peptide": {
+        "description": "Mitochondrion",
+        "end": 5,
+        "start": 1
+      }
+    },
+    {
+      "accession": "P28330",
+      "analysis_end_uniprot": 430,
+      "analysis_start_uniprot": 31,
+      "boundary_source": "exact_transit_peptide",
+      "group_id": "LCAD",
+      "manual_boundary_check": false,
+      "organism": {
+        "common_name": "Human",
+        "lineage": [
+          "Eukaryota",
+          "Metazoa",
+          "Chordata",
+          "Craniata",
+          "Vertebrata",
+          "Euteleostomi",
+          "Mammalia",
+          "Eutheria",
+          "Euarchontoglires",
+          "Primates",
+          "Haplorrhini",
+          "Catarrhini",
+          "Hominidae",
+          "Homo"
+        ],
+        "scientific_name": "Homo sapiens",
+        "taxon_id": 9606
+      },
+      "protein_name": "Long-chain specific acyl-CoA dehydrogenase, mitochondrial",
+      "sequence_length": 430,
+      "transit_peptide": {
+        "description": "Mitochondrion",
+        "end": 30,
+        "start": 1
+      }
+    },
+    {
+      "accession": "P15650",
+      "analysis_end_uniprot": 430,
+      "analysis_start_uniprot": 31,
+      "boundary_source": "exact_transit_peptide",
+      "group_id": "LCAD",
+      "manual_boundary_check": false,
+      "organism": {
+        "common_name": "Rat",
+        "lineage": [
+          "Eukaryota",
+          "Metazoa",
+          "Chordata",
+          "Craniata",
+          "Vertebrata",
+          "Euteleostomi",
+          "Mammalia",
+          "Eutheria",
+          "Euarchontoglires",
+          "Glires",
+          "Rodentia",
+          "Myomorpha",
+          "Muroidea",
+          "Muridae",
+          "Murinae",
+          "Rattus"
+        ],
+        "scientific_name": "Rattus norvegicus",
+        "taxon_id": 10116
+      },
+      "protein_name": "Long-chain specific acyl-CoA dehydrogenase, mitochondrial",
+      "sequence_length": 430,
+      "transit_peptide": {
+        "description": "Mitochondrion",
+        "end": 30,
+        "start": 1
+      }
+    },
+    {
+      "accession": "P51174",
+      "analysis_end_uniprot": 430,
+      "analysis_start_uniprot": 31,
+      "boundary_source": "exact_transit_peptide",
+      "group_id": "LCAD",
+      "manual_boundary_check": false,
+      "organism": {
+        "common_name": "Mouse",
+        "lineage": [
+          "Eukaryota",
+          "Metazoa",
+          "Chordata",
+          "Craniata",
+          "Vertebrata",
+          "Euteleostomi",
+          "Mammalia",
+          "Eutheria",
+          "Euarchontoglires",
+          "Glires",
+          "Rodentia",
+          "Myomorpha",
+          "Muroidea",
+          "Muridae",
+          "Murinae",
+          "Mus",
+          "Mus"
+        ],
+        "scientific_name": "Mus musculus",
+        "taxon_id": 10090
+      },
+      "protein_name": "Long-chain specific acyl-CoA dehydrogenase, mitochondrial",
+      "sequence_length": 430,
+      "transit_peptide": {
+        "description": "Mitochondrion",
+        "end": 30,
+        "start": 1
+      }
+    },
+    {
+      "accession": "Q60HI0",
+      "analysis_end_uniprot": 430,
+      "analysis_start_uniprot": 31,
+      "boundary_source": "exact_transit_peptide",
+      "group_id": "LCAD",
+      "manual_boundary_check": false,
+      "organism": {
+        "common_name": "Crab-eating macaque",
+        "lineage": [
+          "Eukaryota",
+          "Metazoa",
+          "Chordata",
+          "Craniata",
+          "Vertebrata",
+          "Euteleostomi",
+          "Mammalia",
+          "Eutheria",
+          "Euarchontoglires",
+          "Primates",
+          "Haplorrhini",
+          "Catarrhini",
+          "Cercopithecidae",
+          "Cercopithecinae",
+          "Macaca"
+        ],
+        "scientific_name": "Macaca fascicularis",
+        "taxon_id": 9541
+      },
+      "protein_name": "Long-chain specific acyl-CoA dehydrogenase, mitochondrial",
+      "sequence_length": 430,
+      "transit_peptide": {
+        "description": "Mitochondrion",
+        "end": 30,
+        "start": 1
+      }
+    },
+    {
+      "accession": "P79274",
+      "analysis_end_uniprot": 430,
+      "analysis_start_uniprot": 31,
+      "boundary_source": "exact_transit_peptide",
+      "group_id": "LCAD",
+      "manual_boundary_check": false,
+      "organism": {
+        "common_name": "Pig",
+        "lineage": [
+          "Eukaryota",
+          "Metazoa",
+          "Chordata",
+          "Craniata",
+          "Vertebrata",
+          "Euteleostomi",
+          "Mammalia",
+          "Eutheria",
+          "Laurasiatheria",
+          "Artiodactyla",
+          "Suina",
+          "Suidae",
+          "Sus"
+        ],
+        "scientific_name": "Sus scrofa",
+        "taxon_id": 9823
+      },
+      "protein_name": "Long-chain specific acyl-CoA dehydrogenase, mitochondrial",
+      "sequence_length": 430,
+      "transit_peptide": {
+        "description": "Mitochondrion",
+        "end": 30,
+        "start": 1
+      }
+    },
+    {
+      "accession": "P26440",
+      "analysis_end_uniprot": 426,
+      "analysis_start_uniprot": 33,
+      "boundary_source": "exact_transit_peptide",
+      "group_id": "IVD",
+      "manual_boundary_check": false,
+      "organism": {
+        "common_name": "Human",
+        "lineage": [
+          "Eukaryota",
+          "Metazoa",
+          "Chordata",
+          "Craniata",
+          "Vertebrata",
+          "Euteleostomi",
+          "Mammalia",
+          "Eutheria",
+          "Euarchontoglires",
+          "Primates",
+          "Haplorrhini",
+          "Catarrhini",
+          "Hominidae",
+          "Homo"
+        ],
+        "scientific_name": "Homo sapiens",
+        "taxon_id": 9606
+      },
+      "protein_name": "Isovaleryl-CoA dehydrogenase, mitochondrial",
+      "sequence_length": 426,
+      "transit_peptide": {
+        "description": "Mitochondrion",
+        "end": 32,
+        "start": 1
+      }
+    },
+    {
+      "accession": "Q9SWG0",
+      "analysis_end_uniprot": 409,
+      "analysis_start_uniprot": 23,
+      "boundary_source": "exact_transit_peptide",
+      "group_id": "IVD",
+      "manual_boundary_check": false,
+      "organism": {
+        "common_name": "Mouse-ear cress",
+        "lineage": [
+          "Eukaryota",
+          "Viridiplantae",
+          "Streptophyta",
+          "Embryophyta",
+          "Tracheophyta",
+          "Spermatophyta",
+          "Magnoliopsida",
+          "eudicotyledons",
+          "Gunneridae",
+          "Pentapetalae",
+          "rosids",
+          "malvids",
+          "Brassicales",
+          "Brassicaceae",
+          "Camelineae",
+          "Arabidopsis"
+        ],
+        "scientific_name": "Arabidopsis thaliana",
+        "taxon_id": 3702
+      },
+      "protein_name": "Isovaleryl-CoA dehydrogenase, mitochondrial",
+      "sequence_length": 409,
+      "transit_peptide": {
+        "description": "Mitochondrion",
+        "end": 22,
+        "start": 1
+      }
+    },
+    {
+      "accession": "Q9FS87",
+      "analysis_end_uniprot": 412,
+      "analysis_start_uniprot": 26,
+      "boundary_source": "exact_transit_peptide",
+      "group_id": "IVD",
+      "manual_boundary_check": false,
+      "organism": {
+        "common_name": "Potato",
+        "lineage": [
+          "Eukaryota",
+          "Viridiplantae",
+          "Streptophyta",
+          "Embryophyta",
+          "Tracheophyta",
+          "Spermatophyta",
+          "Magnoliopsida",
+          "eudicotyledons",
+          "Gunneridae",
+          "Pentapetalae",
+          "asterids",
+          "lamiids",
+          "Solanales",
+          "Solanaceae",
+          "Solanoideae",
+          "Solaneae",
+          "Solanum"
+        ],
+        "scientific_name": "Solanum tuberosum",
+        "taxon_id": 4113
+      },
+      "protein_name": "Isovaleryl-CoA dehydrogenase, mitochondrial",
+      "sequence_length": 412,
+      "transit_peptide": {
+        "description": "Mitochondrion",
+        "end": 25,
+        "start": 1
+      }
+    },
+    {
+      "accession": "Q9JHI5",
+      "analysis_end_uniprot": 424,
+      "analysis_start_uniprot": 31,
+      "boundary_source": "exact_transit_peptide",
+      "group_id": "IVD",
+      "manual_boundary_check": false,
+      "organism": {
+        "common_name": "Mouse",
+        "lineage": [
+          "Eukaryota",
+          "Metazoa",
+          "Chordata",
+          "Craniata",
+          "Vertebrata",
+          "Euteleostomi",
+          "Mammalia",
+          "Eutheria",
+          "Euarchontoglires",
+          "Glires",
+          "Rodentia",
+          "Myomorpha",
+          "Muroidea",
+          "Muridae",
+          "Murinae",
+          "Mus",
+          "Mus"
+        ],
+        "scientific_name": "Mus musculus",
+        "taxon_id": 10090
+      },
+      "protein_name": "Isovaleryl-CoA dehydrogenase, mitochondrial",
+      "sequence_length": 424,
+      "transit_peptide": {
+        "description": "Mitochondrion",
+        "end": 30,
+        "start": 1
+      }
+    },
+    {
+      "accession": "P12007",
+      "analysis_end_uniprot": 424,
+      "analysis_start_uniprot": 31,
+      "boundary_source": "exact_transit_peptide",
+      "group_id": "IVD",
+      "manual_boundary_check": false,
+      "organism": {
+        "common_name": "Rat",
+        "lineage": [
+          "Eukaryota",
+          "Metazoa",
+          "Chordata",
+          "Craniata",
+          "Vertebrata",
+          "Euteleostomi",
+          "Mammalia",
+          "Eutheria",
+          "Euarchontoglires",
+          "Glires",
+          "Rodentia",
+          "Myomorpha",
+          "Muroidea",
+          "Muridae",
+          "Murinae",
+          "Rattus"
+        ],
+        "scientific_name": "Rattus norvegicus",
+        "taxon_id": 10116
+      },
+      "protein_name": "Isovaleryl-CoA dehydrogenase, mitochondrial",
+      "sequence_length": 424,
+      "transit_peptide": {
+        "description": "Mitochondrion",
+        "end": 30,
+        "start": 1
+      }
+    },
+    {
+      "accession": "Q3SZI8",
+      "analysis_end_uniprot": 426,
+      "analysis_start_uniprot": 33,
+      "boundary_source": "exact_transit_peptide",
+      "group_id": "IVD",
+      "manual_boundary_check": false,
+      "organism": {
+        "common_name": "Bovine",
+        "lineage": [
+          "Eukaryota",
+          "Metazoa",
+          "Chordata",
+          "Craniata",
+          "Vertebrata",
+          "Euteleostomi",
+          "Mammalia",
+          "Eutheria",
+          "Laurasiatheria",
+          "Artiodactyla",
+          "Ruminantia",
+          "Pecora",
+          "Bovidae",
+          "Bovinae",
+          "Bos"
+        ],
+        "scientific_name": "Bos taurus",
+        "taxon_id": 9913
+      },
+      "protein_name": "Isovaleryl-CoA dehydrogenase, mitochondrial",
+      "sequence_length": 426,
+      "transit_peptide": {
+        "description": "Mitochondrion",
+        "end": 32,
+        "start": 1
+      }
+    },
+    {
+      "accession": "Q5RBD5",
+      "analysis_end_uniprot": 423,
+      "analysis_start_uniprot": 30,
+      "boundary_source": "exact_transit_peptide",
+      "group_id": "IVD",
+      "manual_boundary_check": false,
+      "organism": {
+        "common_name": "Sumatran orangutan",
+        "lineage": [
+          "Eukaryota",
+          "Metazoa",
+          "Chordata",
+          "Craniata",
+          "Vertebrata",
+          "Euteleostomi",
+          "Mammalia",
+          "Eutheria",
+          "Euarchontoglires",
+          "Primates",
+          "Haplorrhini",
+          "Catarrhini",
+          "Hominidae",
+          "Pongo"
+        ],
+        "scientific_name": "Pongo abelii",
+        "taxon_id": 9601
+      },
+      "protein_name": "Isovaleryl-CoA dehydrogenase, mitochondrial",
+      "sequence_length": 423,
+      "transit_peptide": {
+        "description": "Mitochondrion",
+        "end": 29,
+        "start": 1
+      }
+    },
+    {
+      "accession": "Q75IM9",
+      "analysis_end_uniprot": 409,
+      "analysis_start_uniprot": 23,
+      "boundary_source": "exact_transit_peptide",
+      "group_id": "IVD",
+      "manual_boundary_check": false,
+      "organism": {
+        "common_name": "Rice",
+        "lineage": [
+          "Eukaryota",
+          "Viridiplantae",
+          "Streptophyta",
+          "Embryophyta",
+          "Tracheophyta",
+          "Spermatophyta",
+          "Magnoliopsida",
+          "Liliopsida",
+          "Poales",
+          "Poaceae",
+          "BOP clade",
+          "Oryzoideae",
+          "Oryzeae",
+          "Oryzinae",
+          "Oryza",
+          "Oryza sativa"
+        ],
+        "scientific_name": "Oryza sativa subsp. japonica",
+        "taxon_id": 39947
+      },
+      "protein_name": "Isovaleryl-CoA dehydrogenase, mitochondrial",
+      "sequence_length": 409,
+      "transit_peptide": {
+        "description": "Mitochondrion",
+        "end": 22,
+        "start": 1
+      }
+    }
+  ],
+  "schema_version": 1,
+  "source_function_sha256": "3f7ba48974d052e46a711f4e50bb7e99e9dc42ef0e4bda09090ecbbf5a38db5f"
+}

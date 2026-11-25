@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "primary_groups": ["SCAD", "MCAD", "LCAD", "IVD"],
+  "expected_sequence_count": 30,
+  "alignment": {
+    "method": "MAFFT L-INS-i",
+    "max_gap_fraction": 0.20
+  },
+  "tree": {
+    "model_selection": "MFP",
+    "ultrafast_bootstrap_replicates": 1000
+  },
+  "conservation": {
+    "alphabet_size": 20,
+    "structural_class_priority": ["acyl", "coa", "fad", "other"],
+    "pairwise_comparisons": [
+      ["acyl", "coa"],
+      ["acyl", "fad"],
+      ["acyl", "other"]
+    ],
+    "bootstrap_replicates": 5000,
+    "random_seed": 20260915
+  },
+  "subfamily_positions": {
+    "minimum_group_dominant_frequency": 0.60,
+    "minimum_groups_meeting_frequency": 3,
+    "top_positions": 20
+  }
+}
