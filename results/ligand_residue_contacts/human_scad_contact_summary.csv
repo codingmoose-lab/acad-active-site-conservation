@@ -1,0 +1,7 @@
+pdb_id,ligand_component,alignment_position,uniprot_position,residue,ligand_instance_count,contact_4A_count,minimum_distance_angstrom,median_distance_angstrom,maximum_distance_angstrom
+9X3I,BCO,118,118,V,4,2,3.383,4.11,4.971
+9X3I,BCO,123,122,L,4,4,3.286,3.333,3.365
+9X3I,BCO,396,391,Y,4,4,3.107,3.242,3.287
+9X4S,HXC,118,118,V,4,4,3.462,3.481,3.611
+9X4S,HXC,123,122,L,4,4,3.185,3.319,3.461
+9X4S,HXC,396,391,Y,4,4,3.099,3.419,3.523

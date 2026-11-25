@@ -1,0 +1,118 @@
+{
+  "ligand_contacts": {
+    "coordinate_sources": [
+      {
+        "path": "data/structures/pdb/1JQI.cif",
+        "sha256": "169e65ff11983a6d8effa145ed4ae306b13408bfa7fe2f955dde8c03b513350f",
+        "url": "https://files.rcsb.org/download/1JQI.cif"
+      },
+      {
+        "path": "data/structures/pdb/3MDE.cif",
+        "sha256": "8bb1a1bbab952ca7fff83de7861254078b53be3f7135c120db83803f0425a378",
+        "url": "https://files.rcsb.org/download/3MDE.cif"
+      },
+      {
+        "path": "data/structures/pdb/8W0U.cif",
+        "sha256": "707fac5b3a01b77e4564d5085f605b6a3447fe248495e7aa8331f6c0dcbe9b25",
+        "url": "https://files.rcsb.org/download/8W0U.cif"
+      },
+      {
+        "path": "data/structures/pdb/9JQ5.cif",
+        "sha256": "abd0817325a60b2df497fa809781d0b7638ee4a2fb5d437d84feb59c2cc6f8fb",
+        "url": "https://files.rcsb.org/download/9JQ5.cif"
+      },
+      {
+        "bytes": 1313652,
+        "path": "data/structures/pdb/9X3I.cif",
+        "sha256": "69fe55d273e7db36d9d106149ebdbc75bbae502a5d510956b30d577edbbfc186",
+        "url": "https://files.rcsb.org/download/9X3I.cif"
+      },
+      {
+        "bytes": 18372,
+        "path": "data/structures/components/BCO.cif",
+        "sha256": "8d718d4193ca892a84f8784a655f0fff293866d4a029f10a8ca89863d5ebd361",
+        "url": "https://files.rcsb.org/ligands/download/BCO.cif"
+      },
+      {
+        "bytes": 1316356,
+        "path": "data/structures/pdb/9X4S.cif",
+        "sha256": "73cb6b6cad355563122d495eb77dd3931a44afb7bdce0f6aefc480be2d6c1dbe",
+        "url": "https://files.rcsb.org/download/9X4S.cif"
+      },
+      {
+        "bytes": 16836,
+        "path": "data/structures/components/HXC.cif",
+        "sha256": "fefff0c2f58961c5743b5fdd06b465362ffa22fd3f87b0b61c6f512a986edb49",
+        "url": "https://files.rcsb.org/ligands/download/HXC.cif"
+      }
+    ],
+    "distance_row_count": 36,
+    "human_scad": {
+      "contact_4A_counts": {
+        "9X3I": {
+          "118": 2,
+          "123": 4,
+          "396": 4
+        },
+        "9X4S": {
+          "118": 4,
+          "123": 4,
+          "396": 4
+        }
+      },
+      "ligand_instance_count": 8
+    },
+    "ligand_instance_count": 12,
+    "structures_missing_coordinates": [],
+    "structures_with_coordinates": [
+      "1JQI",
+      "3MDE",
+      "8W0U",
+      "9JQ5",
+      "9X3I",
+      "9X4S"
+    ]
+  },
+  "recorded_utc": "2026-11-23T16:40:08.430924+00:00",
+  "reviewed_sequence_selection": {
+    "analyzed_sequence_count": 30
+  },
+  "sequence_alignment": {
+    "alignment_length": 423,
+    "alignment_sha256": "102978709ed22666c495abf02431be9b8fbbc99d5f70bc9d45091f67a307d883",
+    "group_sequence_counts": {
+      "IVD": 8,
+      "LCAD": 5,
+      "MCAD": 11,
+      "SCAD": 6
+    },
+    "human_scad_positions": {
+      "118": 118,
+      "123": 122,
+      "396": 391
+    },
+    "representative_positions": {
+      "IVD": {
+        "118": 131,
+        "123": 135,
+        "396": 406
+      },
+      "LCAD": {
+        "118": 136,
+        "123": 140,
+        "396": 411
+      },
+      "MCAD": {
+        "118": 123,
+        "123": 128,
+        "396": 400
+      },
+      "SCAD": {
+        "118": 118,
+        "123": 122,
+        "396": 391
+      }
+    },
+    "sequence_count": 30
+  }
+}

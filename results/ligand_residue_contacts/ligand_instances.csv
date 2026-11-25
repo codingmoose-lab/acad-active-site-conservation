@@ -1,0 +1,13 @@
+pdb_id,uniprot_accession,ligand_component,ligand_instance,author_chain,label_chain,author_residue_number,insertion_code,ligand_heavy_atoms,acyl_heavy_atoms,protein_chains
+1JQI,P15651,CAA,A:C:400:?,A,C,400,?,54,6,A;B
+3MDE,P41367,CO8,A:C:400:?,A,C,400,?,57,9,A;B
+8W0U,P28330,CAA,A:F:502:?,A,F,502,?,54,6,A;B;C;D
+9JQ5,P26440,IVC,A:E:401:?,A,E,401,?,54,6,A;B;C;D
+9X3I,P16219,BCO,A:E:501:?,A,E,501,?,53,5,A;B;C;D
+9X3I,P16219,BCO,B:G:501:?,B,G,501,?,53,5,A;B;C;D
+9X3I,P16219,BCO,C:I:501:?,C,I,501,?,53,5,A;B;C;D
+9X3I,P16219,BCO,D:K:501:?,D,K,501,?,53,5,A;B;C;D
+9X4S,P16219,HXC,A:F:502:?,A,F,502,?,55,7,A;B;C;D
+9X4S,P16219,HXC,B:H:502:?,B,H,502,?,55,7,A;B;C;D
+9X4S,P16219,HXC,C:J:502:?,C,J,502,?,55,7,A;B;C;D
+9X4S,P16219,HXC,D:L:502:?,D,L,502,?,55,7,A;B;C;D
