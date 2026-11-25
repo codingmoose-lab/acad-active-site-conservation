@@ -1,0 +1,305 @@
+@article{https://doi.org/10.1046/j.1432-1033.2003.03948.x,
+author = {Kim, Jung-Ja P. and Miura, Retsu},
+title = {Acyl-CoA dehydrogenases and acyl-CoA oxidases},
+journal = {European Journal of Biochemistry},
+volume = {271},
+number = {3},
+pages = {483-493},
+doi = {https://doi.org/10.1046/j.1432-1033.2003.03948.x},
+url = {https://febs.onlinelibrary.wiley.com/doi/abs/10.1046/j.1432-1033.2003.03948.x},
+eprint = {https://febs.onlinelibrary.wiley.com/doi/pdf/10.1046/j.1432-1033.2003.03948.x},
+abstract = {Acyl-CoA dehydrogenases and acyl-CoA oxidases are two closely related FAD-containing enzyme families that are present in mitochondria and peroxisomes, respectively. They catalyze the dehydrogenation of acyl-CoA thioesters to the corresponding trans-2-enoyl-CoA. This review examines the structure of medium chain acyl-CoA dehydrogenase, as a representative of the dehydrogenase family, with respect to the catalytic mechanism and its broad chain length specificity. Comparing the structures of four other acyl-CoA dehydrogenases provides further insights into the structural basis for the substrate specificity of each of these enzymes. In addition, the structure of peroxisomal acyl-CoA oxidase II from rat liver is compared to that of medium chain acyl-CoA dehydrogenase, and the structural basis for their different oxidative half reactions is discussed.},
+year = {2004}
+}
+
+@article{https://doi.org/10.1046/j.1432-1033.2003.03946.x,
+author = {Ghisla, Sandro and Thorpe, Colin},
+title = {Acyl-CoA dehydrogenases},
+journal = {European Journal of Biochemistry},
+volume = {271},
+number = {3},
+pages = {494-508},
+keywords = {fatty acid β-oxidation, acyl-CoA dehydrogenase, acyl-CoA oxidase α,β-dehydrogenation, mechanisms},
+doi = {https://doi.org/10.1046/j.1432-1033.2003.03946.x},
+url = {https://febs.onlinelibrary.wiley.com/doi/abs/10.1046/j.1432-1033.2003.03946.x},
+eprint = {https://febs.onlinelibrary.wiley.com/doi/pdf/10.1046/j.1432-1033.2003.03946.x},
+abstract = {Acyl-CoA dehydrogenases constitute a family of flavoproteins that catalyze the α,β-dehydrogenation of fatty acid acyl-CoA conjugates. While they differ widely in their specificity, they share the same basic chemical mechanism of α,β-dehydrogenation. Medium chain acyl-CoA dehydrogenase is probably the best-studied member of the class and serves as a model for the study of catalytic mechanisms. Based on medium chain acyl-CoA dehydrogenase we discuss the main factors that bring about catalysis, promote specificity and determine the selective transfer of electrons to electron transferring flavoprotein. The mechanism of α,β-dehydrogenation is viewed as a process in which the substrate αC-H and βC-H bonds are ruptured concertedly, the first hydrogen being removed by the active center base Glu376-COO– as an H+, the second being transferred as a hydride to the flavin N(5) position. Hereby the pKa of the substrate αC-H is lowered from > 20 to ≈ 8 by the effect of specific hydrogen bonds. Concomitantly, the pKa of Glu376-COO– is also raised to 8–9 due to the decrease in polarity brought about by substrate binding. The kinetic sequence of medium chain acyl-CoA dehydrogenase is rather complex and involves several intermediates. A prominent one is the molecular complex of reduced enzyme with the enoyl-CoA product that is characterized by an intense charge transfer absorption and serves as the point of transfer of electrons to the electron transferring flavoprotein. These views are also discussed in the context of the accompanying paper on the three-dimensional properties of acyl-CoA dehydrogenases.},
+year = {2004}
+}
+
+TY  - JOUR
+AU  - Swigoňová, Zuzana
+AU  - Mohsen, Al-Walid
+AU  - Vockley, Jerry
+PY  - 2009
+DA  - 2009/08/01
+TI  - Acyl-CoA Dehydrogenases: Dynamic History of Protein Family Evolution
+JO  - Journal of Molecular Evolution
+SP  - 176
+EP  - 193
+VL  - 69
+IS  - 2
+AB  - The acyl-CoA dehydrogenases (ACADs) are enzymes that catalyze the α,β-dehydrogenation of acyl-CoA esters in fatty acid and amino acid catabolism. Eleven ACADs are now recognized in the sequenced human genome, and several homologs have been reported from bacteria, fungi, plants, and nematodes. We performed a systematic comparative genomic study, integrating homology searches with methods of phylogenetic reconstruction, to investigate the evolutionary history of this family. Sequence analyses indicate origin of the family in the common ancestor of Archaea, Bacteria, and Eukaryota, illustrating its essential role in the metabolism of early life. At least three ACADs were already present at that time: ancestral glutaryl-CoA dehydrogenase (GCD), isovaleryl-CoA dehydrogenase (IVD), and ACAD10/11. Two gene duplications were unique to the eukaryotic domain: one resulted in the VLCAD and ACAD9 paralogs and another in the ACAD10 and ACAD11 paralogs. The overall patchy distribution of specific ACADs across the tree of life is the result of dynamic evolution that includes numerous rounds of gene duplication and secondary losses, interdomain lateral gene transfer events, alteration of cellular localization, and evolution of novel proteins by domain acquisition. Our finding that eukaryotic ACAD species are more closely related to bacterial ACADs is consistent with endosymbiotic origin of ACADs in eukaryotes and further supported by the localization of all nine previously studied ACADs in mitochondria.
+SN  - 1432-1432
+UR  - https://doi.org/10.1007/s00239-009-9263-0
+DO  - 10.1007/s00239-009-9263-0
+ID  - Swigoňová2009
+ER  - 
+
+@article{10.1093/nar/gkp566,
+    author = {Shen, Yao-Qing and Lang, B. Franz and Burger, Gertraud},
+    title = {Diversity and dispersal of a ubiquitous protein family: acyl-CoA dehydrogenases},
+    journal = {Nucleic Acids Research},
+    volume = {37},
+    number = {17},
+    pages = {5619-5631},
+    year = {2009},
+    month = {09},
+    abstract = {Acyl-CoA dehydrogenases (ACADs), which are key enzymes in fatty acid and amino acid catabolism, form a large, pan-taxonomic protein family with at least 13 distinct subfamilies. Yet most reported ACAD members have no subfamily assigned, and little is known about the taxonomic distribution and evolution of the subfamilies. In completely sequenced genomes from approximately 210 species (eukaryotes, bacteria and archaea), we detect ACAD subfamilies by rigorous ortholog identification combining sequence similarity search with phylogeny. We then construct taxonomic subfamily-distribution profiles and build phylogenetic trees with orthologous proteins. Subfamily profiles provide unparalleled insight into the organisms’ energy sources based on genome sequence alone and further predict enzyme substrate specificity, thus generating explicit working hypotheses for targeted biochemical experimentation. Eukaryotic ACAD subfamilies are traditionally considered as mitochondrial proteins, but we found evidence that in fungi one subfamily is located in peroxisomes and participates in a distinct β-oxidation pathway. Finally, we discern horizontal transfer, duplication, loss and secondary acquisition of ACAD genes during evolution of this family. Through these unorthodox expansion strategies, the ACAD family is proficient in utilizing a large range of fatty acids and amino acids—strategies that could have shaped the evolutionary history of many other ancient protein families.},
+    issn = {0305-1048},
+    doi = {10.1093/nar/gkp566},
+    url = {https://doi.org/10.1093/nar/gkp566},
+    eprint = {https://academic.oup.com/nar/article-pdf/37/17/5619/16754167/gkp566.pdf},
+}
+
+@article{
+doi:10.1073/pnas.90.16.7523,
+author = {J J Kim  and M Wang  and R Paschke },
+title = {Crystal structures of medium-chain acyl-CoA dehydrogenase from pig liver mitochondria with and without substrate.},
+journal = {Proceedings of the National Academy of Sciences},
+volume = {90},
+number = {16},
+pages = {7523-7527},
+year = {1993},
+doi = {10.1073/pnas.90.16.7523},
+URL = {https://www.pnas.org/doi/abs/10.1073/pnas.90.16.7523},
+eprint = {https://www.pnas.org/doi/pdf/10.1073/pnas.90.16.7523},
+abstract = {The three-dimensional structure of medium-chain acyl-CoA dehydrogenase from pig mitochondria in the native form and that of a complex of the enzyme and a substrate (product) have been solved and refined by x-ray crystallographic methods at 2.4-A resolution to R factors of 0.172 and 0.173, respectively. The overall polypeptide folding and the quaternary structure of the tetramer are essentially unchanged upon binding of the ligand, octanoyl (octenoyl)-CoA. The ligand binds to the enzyme at the rectus (re) face of the FAD in the crevice between the two alpha-helix domains and the beta-sheet domain of the enzyme. The fatty acyl chain of the thioester substrate is buried inside of the polypeptide and the 3'-AMP moiety is close to the surface of the tetrameric enzyme molecule. The alkyl chain displaces the tightly bound water molecules found in the native enzyme and the carbonyl oxygen of the thioester interacts with the ribityl 2'-hydroxyl group of the FAD and the main-chain carbonyl oxygen of Glu-376. The C alpha--C beta of the fatty acyl moiety lies between the flavin and the gamma-carboxylate of Glu-376, supporting the role of Glu-376 as the base that abstracts the alpha proton in the alpha--beta dehydrogenation reaction catalyzed by the enzyme. Trp-166 and Met-165 are located at the sinister (si) side of the flavin ring at the surface of the enzyme, suggesting that they might be involved in the interactions with electron transferring flavoprotein. Lys-304, the prevalent mutation site found in patients with medium-chain acyl-CoA dehydrogenase deficiency, is located approximately 20 A away from the active site of the enzyme.}}
+
+
+@article{10.1021/bi9607867,
+    author = {Lee, Hyun-Joo K. and Wang, Ming and Paschke, Rosemary and Nandy, Andreas and Ghisla, Sandro and Kim, Jung-Ja P.},
+    title = {Crystal Structures of the Wild Type and the Glu376Gly/Thr255Glu Mutant of
+Human Medium-Chain Acyl-CoA Dehydrogenase:  Influence of the Location of the
+Catalytic Base on Substrate Specificity},
+    journal = {Biochemistry},
+    volume = {35},
+    number = {38},
+    pages = {12412-12420},
+    year = {1996},
+    month = {09},
+    abstract = {Crystal structures of the wild type human medium-chain acyl-CoA
+dehydrogenase (MCADH)
+and a double mutant in which its active center base-arrangement has
+been altered to that of long chain
+acyl-CoA dehydrogenase (LCADH), Glu376Gly/Thr255Glu, have been
+determined by X-ray crystallography at 2.75 and 2.4 Å resolution, respectively. The catalytic
+base responsible for the α-proton
+abstraction from the thioester substrate is Glu376 in MCADH, while that
+in LCADH is Glu255 (MCADH
+numbering), located over 100 residues away in its primary amino acid
+sequence. The structures of the
+mutant complexed with C8-, C12, and C14-CoA have also been determined.
+The human enzyme structure
+is essentially the same as that of the pig enzyme. The structure
+of the mutant is unchanged upon ligand
+binding except for the conformations of a few side chains in the active
+site cavity. The substrate with
+chain length longer than C12 binds to the enzyme in multiple
+conformations at its ω-end. Glu255 has
+two conformations, “active” and “resting” forms, with the
+latter apparently stabilized by forming a hydrogen
+bond with Glu99. Both the direction in which Glu255 approaches the
+Cα atom of the substrate and the
+distance between the Glu255 carboxylate and the Cα atom
+are different from those of Glu376; these
+factors are responsible for the intrinsic differences in the kinetic
+properties as well as the substrate specificity.
+Solvent accessible space at the “midsection” of the active
+site cavity, where the Cα−Cβ bond of
+the
+thioester substrate and the isoalloxazine ring of the FAD are located,
+is larger in the mutant than in the
+wild type enzyme, implying greater O2 accessibility in the
+mutant which might account for the higher
+oxygen reactivity. },
+    issn = {0006-2960},
+    doi = {10.1021/bi9607867},
+    url = {https://doi.org/10.1021/bi9607867},
+    eprint = {https://pubs.acs.org/bichaw/article-pdf/35/38/12412/184585/bi9607867.pdf},
+}
+
+@article{10.1021/bi970422u,
+    author = {Tiffany, Karen A. and Roberts, David L. and Wang, Ming and Paschke, Rosemary and Mohsen, Al-Walid A. and Vockley, Jerry and Kim, Jung-Ja P.},
+    title = {Structure of Human Isovaleryl-CoA Dehydrogenase at 2.6 Å Resolution:  Structural
+Basis for Substrate Specificity,},
+    journal = {Biochemistry},
+    volume = {36},
+    number = {28},
+    pages = {8455-8464},
+    year = {1997},
+    month = {07},
+    abstract = {Isovaleryl-CoA dehydrogenase (IVD) belongs to an
+important flavoprotein family of acyl-CoA dehydrogenases that catalyze the α,β-dehydrogenation of their
+various thioester substrates. Although
+enzymes from this family share similar sequences, catalytic mechanisms,
+and structural properties, the
+position of the catalytic base in the primary sequence is not
+conserved. E376 has been confirmed to be
+the catalytic base in medium-chain (MCAD) and short-chain acyl-CoA
+dehydrogenases and is conserved
+in all members of the acyl-CoA dehydrogenase family except for IVD and
+long-chain acyl-CoA
+dehydrogenase. To understand this dichotomy and to gain a better
+understanding of the factors important
+in determining substrate specificity in this enzyme family, the
+three-dimensional structure of human IVD
+has been determined. Human IVD expressed in Escherichia
+coli crystallizes in the orthorhombic space
+group P212121 with unit
+cell parameters a = 94.0 Å, b = 97.7 Å, and c = 181.7 Å. The structure of IVD
+was solved at 2.6 Å resolution by the molecular replacement method and
+was refined to an R-factor of
+20.7\% with an Rfree of 28.8\%. The overall
+polypeptide fold of IVD is similar to that of other
+members
+of this family for which structural data are available. The
+tightly bound ligand found in the active site of
+the structure of IVD is consistent with that of CoA persulfide.
+The identity of the catalytic base was
+confirmed to be E254, in agreement with previous molecular modeling and
+mutagenesis studies. The
+location of the catalytic residue together with a glycine at position
+374, which is a tyrosine in all other
+members of the acyl-CoA dehydrogenase family, is important for
+conferring branched-chain substrate
+specificity to IVD. },
+    issn = {0006-2960},
+    doi = {10.1021/bi970422u},
+    url = {https://doi.org/10.1021/bi970422u},
+    eprint = {https://pubs.acs.org/bichaw/article-pdf/36/28/8455/369908/bi970422u.pdf},
+}
+
+
+TY  - JOUR
+T1  - Crystal Structure of Rat Short Chain Acyl-CoA Dehydrogenase Complexed with Acetoacetyl-CoA: COMPARISON WITH OTHER ACYL-CoA DEHYDROGENASES *
+AU  - Battaile, Kevin P.
+AU  - Molin-Case, JoAnn
+AU  - Paschke, Rosemary
+AU  - Wang, Ming
+AU  - Bennett, Dennis
+AU  - Vockley, Jerry
+AU  - Kim, Jung-Ja P.
+Y1  - 2002/04/05
+PY  - 2002
+N1  - doi: 10.1074/jbc.M111296200
+DO  - 10.1074/jbc.M111296200
+T2  - Journal of Biological Chemistry
+JF  - Journal of Biological Chemistry
+SP  - 12200
+EP  - 12207
+VL  - 277
+IS  - 14
+PB  - Elsevier
+N2  - The acyl-CoA dehydrogenases are a family of flavin adenine dinucleotide-containing enzymes that catalyze the first step in the ?-oxidation of fatty acids and catabolism of some amino acids. They exhibit high sequence identity and yet are quite specific in their substrate binding. Short chain acyl-CoA dehydrogenase has maximal activity toward butyryl-CoA and negligible activity toward substrates longer than octanoyl-CoA. The crystal structure of rat short chain acyl-CoA dehydrogenase complexed with the inhibitor acetoacetyl-CoA has been determined at 2.25 Å resolution. Short chain acyl-CoA dehydrogenase is a homotetramer with a subunit mass of 43 kDa and crystallizes in the space group P321 with a = 143.61 Å and c = 77.46 Å. There are two monomers in the asymmetric unit. The overall structure of short chain acyl-CoA dehydrogenase is very similar to those of medium chain acyl-CoA dehydrogenase, isovaleryl-CoA dehydrogenase, and bacterial short chain acyl-CoA dehydrogenase with a three-domain structure composed of N- and C-terminal α-helical domains separated by a ?-sheet domain. Comparison to other acyl-CoA dehydrogenases has provided additional insight into the basis of substrate specificity and the nature of the oxidase activity in this enzyme family. Ten reported pathogenic human mutations and two polymorphisms have been mapped onto the structure of short chain acyl-CoA dehydrogenase. None of the mutations directly affect the binding cavity or intersubunit interactions.
+AB  - The acyl-CoA dehydrogenases are a family of flavin adenine dinucleotide-containing enzymes that catalyze the first step in the ?-oxidation of fatty acids and catabolism of some amino acids. They exhibit high sequence identity and yet are quite specific in their substrate binding. Short chain acyl-CoA dehydrogenase has maximal activity toward butyryl-CoA and negligible activity toward substrates longer than octanoyl-CoA. The crystal structure of rat short chain acyl-CoA dehydrogenase complexed with the inhibitor acetoacetyl-CoA has been determined at 2.25 Å resolution. Short chain acyl-CoA dehydrogenase is a homotetramer with a subunit mass of 43 kDa and crystallizes in the space group P321 with a = 143.61 Å and c = 77.46 Å. There are two monomers in the asymmetric unit. The overall structure of short chain acyl-CoA dehydrogenase is very similar to those of medium chain acyl-CoA dehydrogenase, isovaleryl-CoA dehydrogenase, and bacterial short chain acyl-CoA dehydrogenase with a three-domain structure composed of N- and C-terminal α-helical domains separated by a ?-sheet domain. Comparison to other acyl-CoA dehydrogenases has provided additional insight into the basis of substrate specificity and the nature of the oxidase activity in this enzyme family. Ten reported pathogenic human mutations and two polymorphisms have been mapped onto the structure of short chain acyl-CoA dehydrogenase. None of the mutations directly affect the binding cavity or intersubunit interactions.
+SN  - 0021-9258
+M3  - doi: 10.1074/jbc.M111296200
+UR  - https://doi.org/10.1074/jbc.M111296200
+Y2  - 2026/09/15
+ER  - 
+
+
+TY  - JOUR
+T1  - Structural Basis for Substrate Fatty Acyl Chain Specificity: CRYSTAL STRUCTURE OF HUMAN VERY-LONG-CHAIN ACYL-CoA DEHYDROGENASE *
+AU  - McAndrew, Ryan P.
+AU  - Wang, Yudong
+AU  - Mohsen, Al-Walid
+AU  - He, Miao
+AU  - Vockley, Jerry
+AU  - Kim, Jung-Ja P.
+Y1  - 2008/04/04
+PY  - 2008
+N1  - doi: 10.1074/jbc.M709135200
+DO  - 10.1074/jbc.M709135200
+T2  - Journal of Biological Chemistry
+JF  - Journal of Biological Chemistry
+SP  - 9435
+EP  - 9443
+VL  - 283
+IS  - 14
+PB  - Elsevier
+N2  - Very-long-chain acyl-CoA dehydrogenase (VLCAD) is a member of the family of acyl-CoA dehydrogenases (ACADs). Unlike the other ACADs, which are soluble homotetramers, VLCAD is a homodimer associated with the mitochondrial membrane. VLCAD also possesses an additional 180 residues in the C terminus that are not present in the other ACADs. We have determined the crystal structure of VLCAD complexed with myristoyl-CoA, obtained by co-crystallization, to 1.91-Å resolution. The overall fold of the N-terminal ?400 residues of VLCAD is similar to that of the soluble ACADs including medium-chain acyl-CoA dehydrogenase (MCAD). The novel C-terminal domain forms an α-helical bundle that is positioned perpendicular to the two N-terminal helical domains. The fatty acyl moiety of the bound substrate/product is deeply imbedded inside the protein; however, the adenosine pyrophosphate portion of the C14-CoA ligand is disordered because of partial hydrolysis of the thioester bond and high mobility of the CoA moiety. The location of Glu-422 with respect to the C2-C3 of the bound ligand and FAD confirms Glu-422 to be the catalytic base. In MCAD, Gln-95 and Glu-99 form the base of the substrate binding cavity. In VLCAD, these residues are glycines (Gly-175 and Gly-178), allowing the binding channel to extend for an additional 12Å and permitting substrate acyl chain lengths as long as 24 carbons to bind. VLCAD deficiency is among the more common defects of mitochondrial ?-oxidation and, if left undiagnosed, can be fatal. This structure allows us to gain insight into how a variant VLCAD genotype results in a clinical phenotype.
+AB  - Very-long-chain acyl-CoA dehydrogenase (VLCAD) is a member of the family of acyl-CoA dehydrogenases (ACADs). Unlike the other ACADs, which are soluble homotetramers, VLCAD is a homodimer associated with the mitochondrial membrane. VLCAD also possesses an additional 180 residues in the C terminus that are not present in the other ACADs. We have determined the crystal structure of VLCAD complexed with myristoyl-CoA, obtained by co-crystallization, to 1.91-Å resolution. The overall fold of the N-terminal ?400 residues of VLCAD is similar to that of the soluble ACADs including medium-chain acyl-CoA dehydrogenase (MCAD). The novel C-terminal domain forms an α-helical bundle that is positioned perpendicular to the two N-terminal helical domains. The fatty acyl moiety of the bound substrate/product is deeply imbedded inside the protein; however, the adenosine pyrophosphate portion of the C14-CoA ligand is disordered because of partial hydrolysis of the thioester bond and high mobility of the CoA moiety. The location of Glu-422 with respect to the C2-C3 of the bound ligand and FAD confirms Glu-422 to be the catalytic base. In MCAD, Gln-95 and Glu-99 form the base of the substrate binding cavity. In VLCAD, these residues are glycines (Gly-175 and Gly-178), allowing the binding channel to extend for an additional 12Å and permitting substrate acyl chain lengths as long as 24 carbons to bind. VLCAD deficiency is among the more common defects of mitochondrial ?-oxidation and, if left undiagnosed, can be fatal. This structure allows us to gain insight into how a variant VLCAD genotype results in a clinical phenotype.
+SN  - 0021-9258
+M3  - doi: 10.1074/jbc.M709135200
+UR  - https://doi.org/10.1074/jbc.M709135200
+Y2  - 2026/09/15
+ER  - 
+
+@article{https://doi.org/10.1046/j.1432-1327.1998.2570592.x,
+author = {Souri, Masayoshi and Aoyama, Toshifumi and Yamaguchi, Seiji and Hashimoto, Takashi},
+title = {Relationship between structure and substrate-chain-length specificity of mitochondrial very-long-chain acyl-coenzyme A dehydrogenase},
+journal = {European Journal of Biochemistry},
+volume = {257},
+number = {3},
+pages = {592-598},
+keywords = {acyl-CoA dehydrogenase, substrate specificity, mutation, baculovirus expression system, tryptic cleavage.},
+doi = {https://doi.org/10.1046/j.1432-1327.1998.2570592.x},
+url = {https://febs.onlinelibrary.wiley.com/doi/abs/10.1046/j.1432-1327.1998.2570592.x},
+eprint = {https://febs.onlinelibrary.wiley.com/doi/pdf/10.1046/j.1432-1327.1998.2570592.x},
+abstract = {Very-long-chain acyl-coenzyme A dehydrogenase (VLCAD) is one of four enzymes which catalyze the initial step of the mitochondrial β-oxidation with different but overlapping substrate-chain-length specificities. A450P, a variant of VLCAD identified in a patient with VLCAD deficiency, showed abnormal substrate-chain-length specificity. Based on this mutation, we studied the relationship between the structure and substrate-chain-length specificity of VLCAD. When VLCAD was treated with trypsin, a homodimer protein of a 48-kDa polypeptide deprived of both the amino-terminal 22 amino acids and the carboxyl-terminal 145 amino acids of VLCAD was obtained. Six Ala450 variants and tryptic-VLCAD exhibited similar substrate specificities. Effects of long-chain acyl-CoA on the tryptic cleavage and changes in the catalytic properties by deprivation of the carboxyl-terminal region suggest that this region interacts with the fatty acyl moiety of long-chain acyl-CoA. Thus, both Ala450 and the carboxyl-terminal region, which are not shared by other acyl-CoA dehydrogenases, are likely to be the determinating factors in the substrate-chain-length specificity of VLCAD.},
+year = {1998}
+}
+
+TY  - JOUR
+AU  - Narayanan, Beena
+AU  - Xia, Chuanwu
+AU  - McAndrew, Ryan
+AU  - Shen, Anna L.
+AU  - Kim, Jung-Ja P.
+PY  - 2024
+DA  - 2024/06/05
+TI  - Structural basis for expanded substrate specificities of human long chain acyl-CoA dehydrogenase and related acyl-CoA dehydrogenases
+JO  - Scientific Reports
+SP  - 12976
+VL  - 14
+IS  - 1
+AB  - Crystal structures of human long-chain acyl-CoA dehydrogenase (LCAD) and the catalytically inactive Glu291Gln mutant, have been determined. These structures suggest that LCAD harbors functions beyond its historically defined role in mitochondrial β-oxidation of long and medium-chain fatty acids. LCAD is a homotetramer containing one FAD per 43 kDa subunit with Glu291 as the catalytic base. The substrate binding cavity of LCAD reveals key differences which makes it specific for longer and branched chain substrates. The presence of Pro132 near the start of the E helix leads to helix unwinding that, together with adjacent smaller residues, permits binding of bulky substrates such as 3α, 7α, l2α-trihydroxy-5β-cholestan-26-oyl-CoA. This structural element is also utilized by ACAD11, a eucaryotic ACAD of unknown function, as well as bacterial ACADs known to metabolize sterol substrates. Sequence comparison suggests that ACAD10, another ACAD of unknown function, may also share this substrate specificity. These results suggest that LCAD, ACAD10, ACAD11 constitute a distinct class of eucaryotic acyl CoA dehydrogenases.
+SN  - 2045-2322
+UR  - https://doi.org/10.1038/s41598-024-63027-6
+DO  - 10.1038/s41598-024-63027-6
+ID  - Narayanan2024
+ER  - 
+
+@article{
+doi:10.34133/research.0661,
+author = {Kaide Ju  and Fang Bai  and Youwei Xu  and Qingao Li  and Gengchen Su  and Ye Jin  and Houzao Chen  and Shuyang Zhang  and Xiaodong Luan },
+title = {Structural Insights into Isovaleryl-Coenzyme A Dehydrogenase: Mechanisms of Substrate Specificity and Implications of Isovaleric Acidemia-Associated Mutations},
+journal = {Research},
+volume = {8},
+number = {},
+pages = {0661},
+year = {2025},
+doi = {10.34133/research.0661},
+URL = {https://spj.science.org/doi/abs/10.34133/research.0661},
+eprint = {https://spj.science.org/doi/pdf/10.34133/research.0661},
+abstract = {Isovaleryl-CoA (coenzyme A) dehydrogenase (IVD) plays a pivotal role in the catabolism of leucine, converting isovaleryl-CoA to 3-methylcrotonyl-CoA. Dysfunction of IVD is linked to isovaleric acidemia (IVA), a rare metabolic disorder characterized by the accumulation of toxic metabolites. In this study, we present the cryo-electron microscopy structures of human IVD, resolved both in its apo form and in complex with its substrates, isovaleryl-CoA and butyryl-CoA. Our findings reveal a tetrameric architecture with distinct substrate-binding pockets that facilitate the enzyme’s preference for short branched-chain acyl-CoAs. Key residues involved in FAD binding and substrate interaction were identified, elucidating the catalytic mechanism of IVD. Additionally, we investigated the impact of various disease-associated hotspot mutations derived from different regions, demonstrating their effects on enzyme stability and activity. Notably, mutations such as A314V, S281G/F382V, and E411K resulted in substantial loss of function, while others exhibited milder effects, which is consistent with our structural analyses. These insights enhance our understanding of IVD’s enzymatic properties and provide a foundation for developing targeted therapies for IVA.}}
+
+@Article{ijms27062657,
+AUTHOR = {Bai, Fang and Li, Xinru and Ju, Kaide and Pan, Xijiang and Jin, Ye and You, Zhijing and Zhang, Lili and Liu, Zhaoxia and Zhang, Shuyang and Luan, Xiaodong},
+TITLE = {Structure and Substrate Specificity of Human Short-Chain Acyl-CoA Dehydrogenase and Insights into Pathogenicity of Disease-Associated Mutations},
+JOURNAL = {International Journal of Molecular Sciences},
+VOLUME = {27},
+YEAR = {2026},
+NUMBER = {6},
+ARTICLE-NUMBER = {2657},
+URL = {https://www.mdpi.com/1422-0067/27/6/2657},
+PubMedID = {41898520},
+ISSN = {1422-0067},
+ABSTRACT = {Short-chain acyl-CoA dehydrogenase (SCAD) is a critical enzyme in mitochondrial fatty acid β-oxidation, catalyzing the initial dehydrogenation of short-chain acyl-CoAs. Mutations in the ACADS gene cause SCAD deficiency (SCADD), a disorder with remarkably heterogeneous clinical presentation. However, the molecular mechanisms underlying substrate specificity and the pathogenicity of most ACADS variants remain poorly understood. Here, we present high-resolution cryo-EM structures of human SCAD in complex with its physiological substrate butyryl-CoA (C4) and the longer substrate hexanoyl-CoA (C6). The butyryl-CoA-bound structure at 2.1 Å resolution details a pre-catalytic geometry ideal for hydride transfer, with Glu392 positioned as the catalytic base. We systematically characterized nineteen disease-associated mutations, which we classify into three functional categories: those disrupting FAD binding, those impairing substrate binding, and those compromising protein folding and stability. In addition, using the W177R mutant as a representative model, we demonstrate that folding-defective mutations provoke protein aggregation, leading to proteotoxicity, oxidative stress, and apoptosis, revealing a pathogenic mechanism beyond mere catalytic loss. In brief, our integrated findings elucidate the structural determinants of substrate specificity and catalytic mechanism in SCAD, and provide mechanistic insights into the functional impairments caused by mutations linked to SCADD.},
+DOI = {10.3390/ijms27062657}
+}
+
+
+
