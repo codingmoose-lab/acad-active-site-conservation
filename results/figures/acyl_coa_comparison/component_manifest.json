@@ -1,0 +1,71 @@
+{
+  "schema_version": 3,
+  "summary_source": "results/summary/acyl_pocket_positions.csv",
+  "components": [
+    {
+      "group": "SCAD",
+      "pdb_id": "1JQI",
+      "whole": "results/figures/acyl_coa_comparison/panels/whole_structures/SCAD_1JQI.pdf",
+      "position396": "results/figures/acyl_coa_comparison/panels/msa396_local/SCAD_Y391.pdf",
+      "alignment_column": 396,
+      "residue": "Y",
+      "representative_position": 391,
+      "distance_angstrom": 3.052,
+      "closest_protein_atom": "CD1",
+      "closest_acyl_atom": "O3",
+      "closest_atom_pair_distance_angstrom": 3.051893510593054,
+      "contact_4A": true
+    },
+    {
+      "group": "MCAD",
+      "pdb_id": "3MDE",
+      "whole": "results/figures/acyl_coa_comparison/panels/whole_structures/MCAD_3MDE.pdf",
+      "position396": "results/figures/acyl_coa_comparison/panels/msa396_local/MCAD_Y400.pdf",
+      "alignment_column": 396,
+      "residue": "Y",
+      "representative_position": 400,
+      "distance_angstrom": 3.084,
+      "closest_protein_atom": "CB",
+      "closest_acyl_atom": "O1'",
+      "closest_atom_pair_distance_angstrom": 3.0838809964069624,
+      "contact_4A": true
+    },
+    {
+      "group": "LCAD",
+      "pdb_id": "8W0U",
+      "whole": "results/figures/acyl_coa_comparison/panels/whole_structures/LCAD_8W0U.pdf",
+      "position396": "results/figures/acyl_coa_comparison/panels/msa396_local/LCAD_Y411.pdf",
+      "alignment_column": 396,
+      "residue": "Y",
+      "representative_position": 411,
+      "distance_angstrom": 3.495,
+      "closest_protein_atom": "CB",
+      "closest_acyl_atom": "O1",
+      "closest_atom_pair_distance_angstrom": 3.495247916815058,
+      "contact_4A": true
+    },
+    {
+      "group": "IVD",
+      "pdb_id": "9JQ5",
+      "whole": "results/figures/acyl_coa_comparison/panels/whole_structures/IVD_9JQ5.pdf",
+      "position396": "results/figures/acyl_coa_comparison/panels/msa396_local/IVD_G406.pdf",
+      "alignment_column": 396,
+      "residue": "G",
+      "representative_position": 406,
+      "distance_angstrom": 4.307,
+      "closest_protein_atom": "CA",
+      "closest_acyl_atom": "C26",
+      "closest_atom_pair_distance_angstrom": 4.306726250877809,
+      "contact_4A": false
+    }
+  ],
+  "manuscript_comparison": {
+    "png": "results/figures/acyl_coa_comparison/manuscript/homologous_substrate_contact_comparison.png",
+    "pdf": "results/figures/acyl_coa_comparison/manuscript/homologous_substrate_contact_comparison.pdf",
+    "panel_a": "MSA 396 local structural comparison",
+    "panel_b": "Minimum distances for MSA 118, 123, and 396",
+    "panel_c": "Sequence patterns for MSA 118, 123, and 396",
+    "panel_c_source": "results/subfamily_positions/subfamily_positions.json",
+    "group_count_source": "results/summary/group_summary.csv"
+  }
+}

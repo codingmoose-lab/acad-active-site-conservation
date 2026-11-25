@@ -1,0 +1,77 @@
+{
+  "schema_version": 3,
+  "palette": {
+    "protein": "#D9D9D9",
+    "ligand": "#2F6B3C",
+    "fad": "#D7BD3F",
+    "contact": "#F8ED62",
+    "noncontact": "#DA2C43",
+    "engineered": "#3FA66B",
+    "text": "#1A1A1A",
+    "line": "#333333"
+  },
+  "render": {
+    "width": 2400,
+    "height": 1800,
+    "zoom_buffer_angstrom": 8.0,
+    "protein_cartoon_transparency": 0.06,
+    "render_scope": "all modeled protein chains plus all configured substrate and FAD instances",
+    "focus_width": 1600,
+    "focus_height": 1200,
+    "focus_zoom_buffer_angstrom": 5.5
+  },
+  "groups": {
+    "SCAD": {
+      "pdb_id": "1JQI",
+      "chain": "A",
+      "substrate_component": "CAA",
+      "cofactor_component": "FAD",
+      "focus_pymol_resi": {
+        "118": "94",
+        "123": "98",
+        "396": "367"
+      },
+      "engineered_pymol_resi": null,
+      "engineered_label": null
+    },
+    "MCAD": {
+      "pdb_id": "3MDE",
+      "chain": "A",
+      "substrate_component": "CO8",
+      "cofactor_component": "FAD",
+      "focus_pymol_resi": {
+        "118": "98",
+        "123": "103",
+        "396": "375"
+      },
+      "engineered_pymol_resi": null,
+      "engineered_label": null
+    },
+    "LCAD": {
+      "pdb_id": "8W0U",
+      "chain": "A",
+      "substrate_component": "CAA",
+      "cofactor_component": "FAD",
+      "focus_pymol_resi": {
+        "118": "136",
+        "123": "140",
+        "396": "411"
+      },
+      "engineered_pymol_resi": null,
+      "engineered_label": null
+    },
+    "IVD": {
+      "pdb_id": "9JQ5",
+      "chain": "A",
+      "substrate_component": "IVC",
+      "cofactor_component": "FAD",
+      "focus_pymol_resi": {
+        "118": "99",
+        "123": "103",
+        "396": "374"
+      },
+      "engineered_pymol_resi": "254",
+      "engineered_label": "E286A"
+    }
+  }
+}
