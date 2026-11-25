@@ -1,0 +1,5 @@
+group_id,sequence_count,within_group_pair_count,within_group_identity_min,within_group_identity_median,within_group_identity_max,unrooted_split_present,unrooted_split_support
+SCAD,6,15,0.899485,0.914948,0.997423,true,100
+MCAD,11,55,0.558673,0.716456,0.997475,true,100
+LCAD,5,10,0.867500,0.908750,0.967500,true,100
+IVD,8,28,0.652742,0.678851,0.994924,true,100

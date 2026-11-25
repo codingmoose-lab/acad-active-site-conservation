@@ -1,0 +1,121 @@
+{
+  "acyl_contact_candidate_count": 9,
+  "alignment_length": 423,
+  "candidate_count": 318,
+  "focus_pocket_columns": [
+    118,
+    123,
+    396
+  ],
+  "group_sequence_counts": {
+    "IVD": 8,
+    "LCAD": 5,
+    "MCAD": 11,
+    "SCAD": 6
+  },
+  "interpretation_limits": {
+    "catalytic_columns": "Alignment columns 275 and 397 are retained as known catalytic-base correspondence, not as newly identified substrate-recognition positions.",
+    "pairwise_conservation_claim": "Use adjusted pairwise p-values; do not describe an acyl-contact class difference as statistically supported when BH-adjusted p is at least 0.05.",
+    "subfamily_position_claim": "Ranked positions are descriptive and are not treated as independent causal substrate-specificity sites."
+  },
+  "known_catalytic_correspondence_columns": [
+    275,
+    397
+  ],
+  "kruskal_wallis": {
+    "p_value": 0.00018188361293921702,
+    "statistic": 19.85520227280949
+  },
+  "pairwise": [
+    {
+      "bh_adjusted_p": 0.2155687109787046,
+      "bootstrap_ci95": [
+        -0.2645246699925753,
+        0.05154581491625898
+      ],
+      "left": "acyl",
+      "mannwhitney_u": 81.0,
+      "median_difference": -0.13335182694363967,
+      "median_left": 0.642764760898791,
+      "median_right": 0.7761165878424306,
+      "n_left": 10,
+      "n_right": 24,
+      "p_value": 0.14371247398580306,
+      "right": "coa"
+    },
+    {
+      "bh_adjusted_p": 0.11660021317914157,
+      "bootstrap_ci95": [
+        -0.30845092439501376,
+        0.0257842100113983
+      ],
+      "left": "acyl",
+      "mannwhitney_u": 65.0,
+      "median_difference": -0.13787058916280825,
+      "median_left": 0.642764760898791,
+      "median_right": 0.7806353500615992,
+      "n_left": 10,
+      "n_right": 24,
+      "p_value": 0.038866737726380524,
+      "right": "fad"
+    },
+    {
+      "bh_adjusted_p": 0.7780591715984396,
+      "bootstrap_ci95": [
+        -0.07993753211567034,
+        0.16491646685228223
+      ],
+      "left": "acyl",
+      "mannwhitney_u": 1710.5,
+      "median_difference": -0.006022557142950191,
+      "median_left": 0.642764760898791,
+      "median_right": 0.6487873180417412,
+      "n_left": 10,
+      "n_right": 325,
+      "p_value": 0.7780591715984395,
+      "right": "other"
+    }
+  ],
+  "primary_column_count": 383,
+  "ranked_position_count": 383,
+  "residue_class_counts": {
+    "acyl": 10,
+    "coa": 24,
+    "fad": 24,
+    "other": 325
+  },
+  "residue_class_medians": {
+    "acyl": 0.642764760898791,
+    "coa": 0.7761165878424306,
+    "fad": 0.7806353500615992,
+    "other": 0.6487873180417412
+  },
+  "schema_version": 1,
+  "sequence_count": 30,
+  "source_sha256": {
+    "alignment": "102978709ed22666c495abf02431be9b8fbbc99d5f70bc9d45091f67a307d883",
+    "conservation": "0dcfa1b802abea3d6340dcb3259e5509abdd307943e6f02284b2d3241d3f8149",
+    "contacts": "12b6d9615840e279767da859f4a9adf8f2c30c219167137e3e9ea83ca4da34b9",
+    "sequence_metadata": "f7ec145263e00d5935e85b268aa1e679dcf2167a6807940564f778b3e23f23b5",
+    "subfamily_positions": "8f815180a3f7d46daa77864dc7602ad3d7513fc9ea7979468b2d9a50c5b39d81",
+    "tree": "8637b3d36ca4f895f11d5f230d7618b3a17d17583767b95ae4fbcf5e0cd1a7d5"
+  },
+  "unrooted_group_splits": {
+    "IVD": {
+      "support": 100.0,
+      "unrooted_split_present": true
+    },
+    "LCAD": {
+      "support": 100.0,
+      "unrooted_split_present": true
+    },
+    "MCAD": {
+      "support": 100.0,
+      "unrooted_split_present": true
+    },
+    "SCAD": {
+      "support": 100.0,
+      "unrooted_split_present": true
+    }
+  }
+}

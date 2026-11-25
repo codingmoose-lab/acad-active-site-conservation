@@ -1,0 +1,13 @@
+alignment_column,group,sequence_count,dominant_residue,dominant_frequency,dominant_count,representative_uniprot_position,min_acyl_distance_angstrom,contact_3.5A,contact_4.0A,contact_4.5A,contact_5.0A
+118,SCAD,6,V,1.0,6,118,3.495,True,True,True,True
+118,MCAD,11,I,0.9090909090909091,10,123,6.341,False,False,False,False
+118,LCAD,5,L,0.6,3,136,3.386,True,True,True,True
+118,IVD,8,A,1.0,8,131,3.446,True,True,True,True
+123,SCAD,6,L,1.0,6,122,3.512,False,True,True,True
+123,MCAD,11,L,1.0,11,128,3.387,True,True,True,True
+123,LCAD,5,I,1.0,5,140,5.52,False,False,False,False
+123,IVD,8,L,1.0,8,135,2.764,True,True,True,True
+396,SCAD,6,Y,1.0,6,391,3.052,True,True,True,True
+396,MCAD,11,Y,1.0,11,400,3.084,True,True,True,True
+396,LCAD,5,Y,1.0,5,411,3.495,True,True,True,True
+396,IVD,8,G,1.0,8,406,4.307,False,False,True,True

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "source": "results/summary/acyl_pocket_positions.csv",
+  "focus_positions": [
+    118,
+    123,
+    396
+  ],
+  "primary_contact_threshold_angstrom": 4.0,
+  "sensitivity_thresholds_angstrom": [
+    3.5,
+    4.0,
+    4.5,
+    5.0
+  ],
+  "msa396_residues": {
+    "SCAD": "Y",
+    "MCAD": "Y",
+    "LCAD": "Y",
+    "IVD": "G"
+  },
+  "msa396_distances_angstrom": {
+    "SCAD": 3.052,
+    "MCAD": 3.084,
+    "LCAD": 3.495,
+    "IVD": 4.307
+  },
+  "msa396_primary_contacts": {
+    "SCAD": true,
+    "MCAD": true,
+    "LCAD": true,
+    "IVD": false
+  },
+  "msa396_4p5A_contacts": {
+    "SCAD": true,
+    "MCAD": true,
+    "LCAD": true,
+    "IVD": true
+  },
+  "interpretation": "Descriptive sequence/geometry synthesis; not a causal substitution test."
+}
