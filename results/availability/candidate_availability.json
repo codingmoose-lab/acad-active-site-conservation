@@ -1,0 +1,155 @@
+{
+  "candidate_groups": [
+    {
+      "group_id": "SCAD",
+      "reviewed_query_count": 6,
+      "seed_entries": [
+        {
+          "accession": "P16219",
+          "binding_or_active_feature_count": 10,
+          "catalytic_activity_comment_count": 4,
+          "cofactor_comment_count": 1,
+          "kinetics_comment_count": 0,
+          "pdb_count": 4,
+          "pdb_ids": [
+            "2VIG",
+            "7Y0A",
+            "7Y0B",
+            "8SGS"
+          ],
+          "reference_count": 13,
+          "reviewed_entry_type": "UniProtKB reviewed (Swiss-Prot)",
+          "sequence_length": 412
+        }
+      ],
+      "uniprot_query": "protein_name:\"Short-chain specific acyl-CoA dehydrogenase\""
+    },
+    {
+      "group_id": "MCAD",
+      "reviewed_query_count": 11,
+      "seed_entries": [
+        {
+          "accession": "P11310",
+          "binding_or_active_feature_count": 11,
+          "catalytic_activity_comment_count": 8,
+          "cofactor_comment_count": 1,
+          "kinetics_comment_count": 1,
+          "pdb_count": 7,
+          "pdb_ids": [
+            "1EGC",
+            "1EGD",
+            "1EGE",
+            "1T9G",
+            "2A1T",
+            "4P13",
+            "8SGP"
+          ],
+          "reference_count": 40,
+          "reviewed_entry_type": "UniProtKB reviewed (Swiss-Prot)",
+          "sequence_length": 421
+        }
+      ],
+      "uniprot_query": "protein_name:\"Medium-chain specific acyl-CoA dehydrogenase\""
+    },
+    {
+      "group_id": "LCAD",
+      "reviewed_query_count": 9,
+      "seed_entries": [
+        {
+          "accession": "P28330",
+          "binding_or_active_feature_count": 12,
+          "catalytic_activity_comment_count": 43,
+          "cofactor_comment_count": 1,
+          "kinetics_comment_count": 1,
+          "pdb_count": 3,
+          "pdb_ids": [
+            "8W0T",
+            "8W0U",
+            "8W0Z"
+          ],
+          "reference_count": 16,
+          "reviewed_entry_type": "UniProtKB reviewed (Swiss-Prot)",
+          "sequence_length": 430
+        }
+      ],
+      "uniprot_query": "protein_name:\"Long-chain specific acyl-CoA dehydrogenase\""
+    },
+    {
+      "group_id": "VLCAD",
+      "reviewed_query_count": 4,
+      "seed_entries": [
+        {
+          "accession": "P49748",
+          "binding_or_active_feature_count": 6,
+          "catalytic_activity_comment_count": 47,
+          "cofactor_comment_count": 1,
+          "kinetics_comment_count": 1,
+          "pdb_count": 3,
+          "pdb_ids": [
+            "2UXW",
+            "3B96",
+            "7S7G"
+          ],
+          "reference_count": 25,
+          "reviewed_entry_type": "UniProtKB reviewed (Swiss-Prot)",
+          "sequence_length": 655
+        }
+      ],
+      "uniprot_query": "protein_name:\"Very long-chain specific acyl-CoA dehydrogenase\""
+    },
+    {
+      "group_id": "IVD",
+      "reviewed_query_count": 10,
+      "seed_entries": [
+        {
+          "accession": "P26440",
+          "binding_or_active_feature_count": 12,
+          "catalytic_activity_comment_count": 5,
+          "cofactor_comment_count": 1,
+          "kinetics_comment_count": 0,
+          "pdb_count": 5,
+          "pdb_ids": [
+            "1IVH",
+            "8SGR",
+            "9JQ3",
+            "9JQ4",
+            "9JQ5"
+          ],
+          "reference_count": 22,
+          "reviewed_entry_type": "UniProtKB reviewed (Swiss-Prot)",
+          "sequence_length": 426
+        }
+      ],
+      "uniprot_query": "protein_name:\"Isovaleryl-CoA dehydrogenase\""
+    },
+    {
+      "group_id": "SBCAD",
+      "reviewed_query_count": 6,
+      "seed_entries": [
+        {
+          "accession": "P45954",
+          "binding_or_active_feature_count": 11,
+          "catalytic_activity_comment_count": 9,
+          "cofactor_comment_count": 1,
+          "kinetics_comment_count": 1,
+          "pdb_count": 1,
+          "pdb_ids": [
+            "2JIF"
+          ],
+          "reference_count": 19,
+          "reviewed_entry_type": "UniProtKB reviewed (Swiss-Prot)",
+          "sequence_length": 432
+        }
+      ],
+      "uniprot_query": "protein_name:\"Short/branched chain specific acyl-CoA dehydrogenase\""
+    }
+  ],
+  "purpose": "Reviewed UniProt and PDB availability for configured ACAD groups",
+  "rules": {
+    "do_not_choose_groups_from_conservation_results": true,
+    "minimum_retained_groups": 3,
+    "primary_function_set": "reviewed UniProt entries with literature-linked catalytic activity or kinetics; final substrate assignment requires inspection of the linked biochemical source",
+    "structure_set": "experimental PDB structures only; ligand identity and biological role are checked before residue-contact analysis"
+  },
+  "schema_version": 1
+}

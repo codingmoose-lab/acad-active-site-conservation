@@ -1,0 +1,37 @@
+group_id,accession,protein_name,passes_name_filter,name_filter_result,has_catalytic_activity_comment,in_analyzed_sequence_set
+SCAD,P16219,"Short-chain specific acyl-CoA dehydrogenase, mitochondrial",True,retained,True,True
+SCAD,P15651,"Short-chain specific acyl-CoA dehydrogenase, mitochondrial",True,retained,True,True
+SCAD,Q3ZBF6,"Short-chain specific acyl-CoA dehydrogenase, mitochondrial",True,retained,True,True
+SCAD,Q07417,"Short-chain specific acyl-CoA dehydrogenase, mitochondrial",True,retained,True,True
+SCAD,P79273,"Short-chain specific acyl-CoA dehydrogenase, mitochondrial",True,retained,True,True
+SCAD,Q5RAS0,"Short-chain specific acyl-CoA dehydrogenase, mitochondrial",True,retained,True,True
+MCAD,Q9VSA3,"Medium-chain specific acyl-CoA dehydrogenase, mitochondrial",True,retained,True,True
+MCAD,P08503,"Medium-chain specific acyl-CoA dehydrogenase, mitochondrial",True,retained,True,True
+MCAD,P45952,"Medium-chain specific acyl-CoA dehydrogenase, mitochondrial",True,retained,True,True
+MCAD,Q3SZB4,"Medium-chain specific acyl-CoA dehydrogenase, mitochondrial",True,retained,True,True
+MCAD,P11310,"Medium-chain specific acyl-CoA dehydrogenase, mitochondrial",True,retained,True,True
+MCAD,Q8HXY8,"Medium-chain specific acyl-CoA dehydrogenase, mitochondrial",True,retained,True,True
+MCAD,A5A6I0,"Medium-chain specific acyl-CoA dehydrogenase, mitochondrial",True,retained,True,True
+MCAD,P41367,"Medium-chain specific acyl-CoA dehydrogenase, mitochondrial",True,retained,True,True
+MCAD,Q22347,"Probable medium-chain specific acyl-CoA dehydrogenase 10, mitochondrial",True,retained,True,True
+MCAD,A8XNF0,"Probable medium-chain specific acyl-CoA dehydrogenase 1, mitochondrial",True,retained,True,True
+MCAD,A8WP91,"Probable medium-chain specific acyl-CoA dehydrogenase 2, mitochondrial",True,retained,True,True
+LCAD,P45953,"Very long-chain specific acyl-CoA dehydrogenase, mitochondrial",False,recommended_name_excluded,True,False
+LCAD,P48818,"Very long-chain specific acyl-CoA dehydrogenase, mitochondrial",False,recommended_name_excluded,True,False
+LCAD,P50544,"Very long-chain specific acyl-CoA dehydrogenase, mitochondrial",False,recommended_name_excluded,True,False
+LCAD,Q8HXY7,"Very long-chain specific acyl-CoA dehydrogenase, mitochondrial",False,recommended_name_excluded,True,False
+LCAD,P28330,"Long-chain specific acyl-CoA dehydrogenase, mitochondrial",True,retained,True,True
+LCAD,P15650,"Long-chain specific acyl-CoA dehydrogenase, mitochondrial",True,retained,True,True
+LCAD,P51174,"Long-chain specific acyl-CoA dehydrogenase, mitochondrial",True,retained,True,True
+LCAD,Q60HI0,"Long-chain specific acyl-CoA dehydrogenase, mitochondrial",True,retained,True,True
+LCAD,P79274,"Long-chain specific acyl-CoA dehydrogenase, mitochondrial",True,retained,True,True
+IVD,P26440,"Isovaleryl-CoA dehydrogenase, mitochondrial",True,retained,True,True
+IVD,Q9SWG0,"Isovaleryl-CoA dehydrogenase, mitochondrial",True,retained,True,True
+IVD,Q9FS87,"Isovaleryl-CoA dehydrogenase, mitochondrial",True,retained,True,True
+IVD,Q9JHI5,"Isovaleryl-CoA dehydrogenase, mitochondrial",True,retained,True,True
+IVD,P12007,"Isovaleryl-CoA dehydrogenase, mitochondrial",True,retained,True,True
+IVD,Q9FS88,"2-methylacyl-CoA dehydrogenase, mitochondrial",False,recommended_name_mismatch,True,False
+IVD,Q3SZI8,"Isovaleryl-CoA dehydrogenase, mitochondrial",True,retained,True,True
+IVD,Q5RBD5,"Isovaleryl-CoA dehydrogenase, mitochondrial",True,retained,True,True
+IVD,Q75IM9,"Isovaleryl-CoA dehydrogenase, mitochondrial",True,retained,True,True
+IVD,P34275,Probable acyl-CoA dehydrogenase 6,False,recommended_name_mismatch,True,False

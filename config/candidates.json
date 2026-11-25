@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "candidate_groups": [
+    {
+      "id": "SCAD",
+      "uniprot_query": "protein_name:\"Short-chain specific acyl-CoA dehydrogenase\"",
+      "seed_accessions": [
+        "P16219"
+      ],
+      "recommended_name_contains": [
+        "short-chain specific acyl-coa dehydrogenase"
+      ],
+      "recommended_name_excludes": [
+        "short/branched"
+      ]
+    },
+    {
+      "id": "MCAD",
+      "uniprot_query": "protein_name:\"Medium-chain specific acyl-CoA dehydrogenase\"",
+      "seed_accessions": [
+        "P11310"
+      ],
+      "recommended_name_contains": [
+        "medium-chain specific acyl-coa dehydrogenase"
+      ],
+      "recommended_name_excludes": []
+    },
+    {
+      "id": "LCAD",
+      "uniprot_query": "protein_name:\"Long-chain specific acyl-CoA dehydrogenase\"",
+      "seed_accessions": [
+        "P28330"
+      ],
+      "recommended_name_contains": [
+        "long-chain specific acyl-coa dehydrogenase"
+      ],
+      "recommended_name_excludes": [
+        "very long-chain",
+        "very-long-chain"
+      ]
+    },
+    {
+      "id": "VLCAD",
+      "uniprot_query": "protein_name:\"Very long-chain specific acyl-CoA dehydrogenase\"",
+      "seed_accessions": [
+        "P49748"
+      ],
+      "recommended_name_contains": [
+        "very long-chain specific acyl-coa dehydrogenase"
+      ],
+      "recommended_name_excludes": []
+    },
+    {
+      "id": "IVD",
+      "uniprot_query": "protein_name:\"Isovaleryl-CoA dehydrogenase\"",
+      "seed_accessions": [
+        "P26440"
+      ],
+      "recommended_name_contains": [
+        "isovaleryl-coa dehydrogenase"
+      ],
+      "recommended_name_excludes": []
+    },
+    {
+      "id": "SBCAD",
+      "uniprot_query": "protein_name:\"Short/branched chain specific acyl-CoA dehydrogenase\"",
+      "seed_accessions": [
+        "P45954"
+      ],
+      "recommended_name_contains": [
+        "short/branched chain specific acyl-coa dehydrogenase"
+      ],
+      "recommended_name_excludes": []
+    }
+  ],
+  "rules": {
+    "primary_function_set": "reviewed UniProt entries with literature-linked catalytic activity or kinetics; final substrate assignment requires inspection of the linked biochemical source",
+    "structure_set": "experimental PDB structures only; ligand identity and biological role are checked before residue-contact analysis",
+    "minimum_retained_groups": 3,
+    "do_not_choose_groups_from_conservation_results": true
+  },
+  "protein_family": "acyl-CoA dehydrogenase"
+}

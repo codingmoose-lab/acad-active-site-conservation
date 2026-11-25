@@ -1,0 +1,21 @@
+{
+  "schema_version": 2,
+  "primary_groups": [
+    "SCAD",
+    "MCAD",
+    "LCAD",
+    "IVD"
+  ],
+  "secondary_sequence_groups": [
+    "SBCAD"
+  ],
+  "excluded_primary_groups": {
+    "SBCAD": "No current public complex in the acquired structure set contains an acyl-pocket ligand suitable for pocket geometry.",
+    "VLCAD": "The current public structure lacks an acyl-pocket ligand and VLCAD has a longer domain architecture than the approximately 400-residue tetrameric ACADs retained for direct structural comparison."
+  },
+  "requirements": {
+    "primary_group_requires_pocket_geometry_structure": true,
+    "primary_group_requires_two_reviewed_catalytic_entries": true,
+    "cross_group_accessions_must_be_zero": true
+  }
+}

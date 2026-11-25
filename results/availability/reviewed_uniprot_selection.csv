@@ -1,0 +1,7 @@
+group_id,query_result_count,name_filter_entry_count,name_filter_excluded_count,analyzed_sequence_count
+SCAD,6,6,0,6
+MCAD,11,11,0,11
+LCAD,9,5,4,5
+VLCAD,4,4,0,0
+IVD,10,8,2,8
+SBCAD,6,6,0,0
