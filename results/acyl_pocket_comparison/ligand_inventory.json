@@ -1,0 +1,1072 @@
+{
+  "component_counts": {
+    "7R3": 1,
+    "AMP": 2,
+    "BCO": 1,
+    "CAA": 2,
+    "CL": 1,
+    "CO8": 2,
+    "COA": 1,
+    "COS": 3,
+    "CS8": 1,
+    "DAO": 1,
+    "EDO": 2,
+    "FAD": 25,
+    "FMT": 1,
+    "IVC": 1
+  },
+  "manual_ligand_check_required": true,
+  "note": "Pocket geometry and preferred-substrate evidence are recorded separately. Unassigned components remain unassigned until their role is checked.",
+  "role_counts": {
+    "IVD:coa_like_inhibitor": 1,
+    "IVD:cofactor": 5,
+    "IVD:physiological_substrate": 1,
+    "IVD:secondary_substrate": 1,
+    "LCAD:bound_acyl_coa": 1,
+    "LCAD:cofactor": 3,
+    "LCAD:pocket_ligand": 1,
+    "MCAD:cofactor": 10,
+    "MCAD:physiological_substrate": 2,
+    "MCAD:substrate_analogue": 1,
+    "MCAD:unassigned": 2,
+    "SBCAD:coa_like_inhibitor": 1,
+    "SBCAD:cofactor": 1,
+    "SBCAD:unassigned": 2,
+    "SCAD:acyl_coa_inhibitor": 1,
+    "SCAD:coa": 1,
+    "SCAD:coa_like_inhibitor": 1,
+    "SCAD:cofactor": 5,
+    "SCAD:unassigned": 3,
+    "VLCAD:cofactor": 1
+  },
+  "schema_version": 5,
+  "source_component_roles_sha256": "ed1808e1459892a92b745fbee427027fad8a2209fbf03807215f752db09ab8a9",
+  "source_function_sha256": "3f7ba48974d052e46a711f4e50bb7e99e9dc42ef0e4bda09090ecbbf5a38db5f",
+  "source_structure_additions_sha256": "45b9ffa81e57f1b1320366fc29654d334a9f522fa2f29fd0ae9a6e9b7af44f4b",
+  "source_structure_sha256": "c1d91eadea89704d7398042bddbecc527ff2d2b06a7046fb588d423332271292",
+  "structure_count": 25,
+  "structures": [
+    {
+      "experimental_method": [
+        "X-RAY DIFFRACTION"
+      ],
+      "groups": [
+        "MCAD"
+      ],
+      "ligands": [
+        {
+          "component_id": "CO8",
+          "entity_id": "2",
+          "formula_weight": 0.894,
+          "is_fad_component": false,
+          "name": "OCTANOYL-COENZYME A",
+          "roles_by_group": {
+            "MCAD": "physiological_substrate"
+          }
+        },
+        {
+          "component_id": "FAD",
+          "entity_id": "3",
+          "formula_weight": 0.786,
+          "is_fad_component": true,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE",
+          "roles_by_group": {
+            "MCAD": "cofactor"
+          }
+        }
+      ],
+      "pdb_id": "1EGC",
+      "pocket_geometry_component_ids_by_group": {
+        "MCAD": [
+          "CO8"
+        ]
+      },
+      "pocket_geometry_groups": [
+        "MCAD"
+      ],
+      "preferred_component_ids_by_group": {
+        "MCAD": [
+          "CO8"
+        ]
+      },
+      "preferred_ligand_groups": [
+        "MCAD"
+      ],
+      "resolution_angstrom": 2.6,
+      "unassigned_component_ids": []
+    },
+    {
+      "experimental_method": [
+        "X-RAY DIFFRACTION"
+      ],
+      "groups": [
+        "MCAD"
+      ],
+      "ligands": [
+        {
+          "component_id": "FAD",
+          "entity_id": "2",
+          "formula_weight": 0.786,
+          "is_fad_component": true,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE",
+          "roles_by_group": {
+            "MCAD": "cofactor"
+          }
+        }
+      ],
+      "pdb_id": "1EGD",
+      "pocket_geometry_component_ids_by_group": {
+        "MCAD": []
+      },
+      "pocket_geometry_groups": [],
+      "preferred_component_ids_by_group": {
+        "MCAD": []
+      },
+      "preferred_ligand_groups": [],
+      "resolution_angstrom": 2.4,
+      "unassigned_component_ids": []
+    },
+    {
+      "experimental_method": [
+        "X-RAY DIFFRACTION"
+      ],
+      "groups": [
+        "MCAD"
+      ],
+      "ligands": [
+        {
+          "component_id": "FAD",
+          "entity_id": "2",
+          "formula_weight": 0.786,
+          "is_fad_component": true,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE",
+          "roles_by_group": {
+            "MCAD": "cofactor"
+          }
+        }
+      ],
+      "pdb_id": "1EGE",
+      "pocket_geometry_component_ids_by_group": {
+        "MCAD": []
+      },
+      "pocket_geometry_groups": [],
+      "preferred_component_ids_by_group": {
+        "MCAD": []
+      },
+      "preferred_ligand_groups": [],
+      "resolution_angstrom": 2.75,
+      "unassigned_component_ids": []
+    },
+    {
+      "experimental_method": [
+        "X-RAY DIFFRACTION"
+      ],
+      "groups": [
+        "IVD"
+      ],
+      "ligands": [
+        {
+          "component_id": "FAD",
+          "entity_id": "2",
+          "formula_weight": 0.786,
+          "is_fad_component": true,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE",
+          "roles_by_group": {
+            "IVD": "cofactor"
+          }
+        },
+        {
+          "component_id": "COS",
+          "entity_id": "3",
+          "formula_weight": 0.8,
+          "is_fad_component": false,
+          "name": "COENZYME A PERSULFIDE",
+          "roles_by_group": {
+            "IVD": "coa_like_inhibitor"
+          }
+        }
+      ],
+      "pdb_id": "1IVH",
+      "pocket_geometry_component_ids_by_group": {
+        "IVD": []
+      },
+      "pocket_geometry_groups": [],
+      "preferred_component_ids_by_group": {
+        "IVD": []
+      },
+      "preferred_ligand_groups": [],
+      "resolution_angstrom": 2.6,
+      "unassigned_component_ids": []
+    },
+    {
+      "experimental_method": [
+        "X-RAY DIFFRACTION"
+      ],
+      "groups": [
+        "SCAD"
+      ],
+      "ligands": [
+        {
+          "component_id": "CAA",
+          "entity_id": "2",
+          "formula_weight": 0.852,
+          "is_fad_component": false,
+          "name": "ACETOACETYL-COENZYME A",
+          "roles_by_group": {
+            "SCAD": "acyl_coa_inhibitor"
+          }
+        },
+        {
+          "component_id": "FAD",
+          "entity_id": "3",
+          "formula_weight": 0.786,
+          "is_fad_component": true,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE",
+          "roles_by_group": {
+            "SCAD": "cofactor"
+          }
+        }
+      ],
+      "pdb_id": "1JQI",
+      "pocket_geometry_component_ids_by_group": {
+        "SCAD": [
+          "CAA"
+        ]
+      },
+      "pocket_geometry_groups": [
+        "SCAD"
+      ],
+      "preferred_component_ids_by_group": {
+        "SCAD": []
+      },
+      "preferred_ligand_groups": [],
+      "resolution_angstrom": 2.25,
+      "unassigned_component_ids": []
+    },
+    {
+      "experimental_method": [
+        "X-RAY DIFFRACTION"
+      ],
+      "groups": [
+        "MCAD"
+      ],
+      "ligands": [
+        {
+          "component_id": "FAD",
+          "entity_id": "4",
+          "formula_weight": 0.786,
+          "is_fad_component": true,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE",
+          "roles_by_group": {
+            "MCAD": "cofactor"
+          }
+        },
+        {
+          "component_id": "AMP",
+          "entity_id": "5",
+          "formula_weight": 0.347,
+          "is_fad_component": false,
+          "name": "ADENOSINE MONOPHOSPHATE",
+          "roles_by_group": {
+            "MCAD": "unassigned"
+          }
+        }
+      ],
+      "pdb_id": "1T9G",
+      "pocket_geometry_component_ids_by_group": {
+        "MCAD": []
+      },
+      "pocket_geometry_groups": [],
+      "preferred_component_ids_by_group": {
+        "MCAD": []
+      },
+      "preferred_ligand_groups": [],
+      "resolution_angstrom": 2.9,
+      "unassigned_component_ids": [
+        "AMP"
+      ]
+    },
+    {
+      "experimental_method": [
+        "X-RAY DIFFRACTION"
+      ],
+      "groups": [
+        "MCAD"
+      ],
+      "ligands": [
+        {
+          "component_id": "FAD",
+          "entity_id": "2",
+          "formula_weight": 0.786,
+          "is_fad_component": true,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE",
+          "roles_by_group": {
+            "MCAD": "cofactor"
+          }
+        },
+        {
+          "component_id": "CS8",
+          "entity_id": "3",
+          "formula_weight": 0.912,
+          "is_fad_component": false,
+          "name": "3-THIAOCTANOYL-COENZYME A",
+          "roles_by_group": {
+            "MCAD": "substrate_analogue"
+          }
+        }
+      ],
+      "pdb_id": "1UDY",
+      "pocket_geometry_component_ids_by_group": {
+        "MCAD": [
+          "CS8"
+        ]
+      },
+      "pocket_geometry_groups": [
+        "MCAD"
+      ],
+      "preferred_component_ids_by_group": {
+        "MCAD": []
+      },
+      "preferred_ligand_groups": [],
+      "resolution_angstrom": 2.4,
+      "unassigned_component_ids": []
+    },
+    {
+      "experimental_method": [
+        "X-RAY DIFFRACTION"
+      ],
+      "groups": [
+        "MCAD"
+      ],
+      "ligands": [
+        {
+          "component_id": "FAD",
+          "entity_id": "4",
+          "formula_weight": 0.786,
+          "is_fad_component": true,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE",
+          "roles_by_group": {
+            "MCAD": "cofactor"
+          }
+        },
+        {
+          "component_id": "AMP",
+          "entity_id": "5",
+          "formula_weight": 0.347,
+          "is_fad_component": false,
+          "name": "ADENOSINE MONOPHOSPHATE",
+          "roles_by_group": {
+            "MCAD": "unassigned"
+          }
+        }
+      ],
+      "pdb_id": "2A1T",
+      "pocket_geometry_component_ids_by_group": {
+        "MCAD": []
+      },
+      "pocket_geometry_groups": [],
+      "preferred_component_ids_by_group": {
+        "MCAD": []
+      },
+      "preferred_ligand_groups": [],
+      "resolution_angstrom": 2.8,
+      "unassigned_component_ids": [
+        "AMP"
+      ]
+    },
+    {
+      "experimental_method": [
+        "X-RAY DIFFRACTION"
+      ],
+      "groups": [
+        "SBCAD"
+      ],
+      "ligands": [
+        {
+          "component_id": "FAD",
+          "entity_id": "2",
+          "formula_weight": 0.786,
+          "is_fad_component": true,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE",
+          "roles_by_group": {
+            "SBCAD": "cofactor"
+          }
+        },
+        {
+          "component_id": "COS",
+          "entity_id": "3",
+          "formula_weight": 0.8,
+          "is_fad_component": false,
+          "name": "COENZYME A PERSULFIDE",
+          "roles_by_group": {
+            "SBCAD": "coa_like_inhibitor"
+          }
+        },
+        {
+          "component_id": "EDO",
+          "entity_id": "4",
+          "formula_weight": 0.062,
+          "is_fad_component": false,
+          "name": "1,2-ETHANEDIOL",
+          "roles_by_group": {
+            "SBCAD": "unassigned"
+          }
+        },
+        {
+          "component_id": "CL",
+          "entity_id": "5",
+          "formula_weight": 0.035,
+          "is_fad_component": false,
+          "name": "CHLORIDE ION",
+          "roles_by_group": {
+            "SBCAD": "unassigned"
+          }
+        }
+      ],
+      "pdb_id": "2JIF",
+      "pocket_geometry_component_ids_by_group": {
+        "SBCAD": []
+      },
+      "pocket_geometry_groups": [],
+      "preferred_component_ids_by_group": {
+        "SBCAD": []
+      },
+      "preferred_ligand_groups": [],
+      "resolution_angstrom": 2.0,
+      "unassigned_component_ids": [
+        "CL",
+        "EDO"
+      ]
+    },
+    {
+      "experimental_method": [
+        "X-RAY DIFFRACTION"
+      ],
+      "groups": [
+        "SCAD"
+      ],
+      "ligands": [
+        {
+          "component_id": "FAD",
+          "entity_id": "2",
+          "formula_weight": 0.786,
+          "is_fad_component": true,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE",
+          "roles_by_group": {
+            "SCAD": "cofactor"
+          }
+        },
+        {
+          "component_id": "EDO",
+          "entity_id": "3",
+          "formula_weight": 0.062,
+          "is_fad_component": false,
+          "name": "1,2-ETHANEDIOL",
+          "roles_by_group": {
+            "SCAD": "unassigned"
+          }
+        },
+        {
+          "component_id": "COS",
+          "entity_id": "4",
+          "formula_weight": 0.8,
+          "is_fad_component": false,
+          "name": "COENZYME A PERSULFIDE",
+          "roles_by_group": {
+            "SCAD": "coa_like_inhibitor"
+          }
+        }
+      ],
+      "pdb_id": "2VIG",
+      "pocket_geometry_component_ids_by_group": {
+        "SCAD": []
+      },
+      "pocket_geometry_groups": [],
+      "preferred_component_ids_by_group": {
+        "SCAD": []
+      },
+      "preferred_ligand_groups": [],
+      "resolution_angstrom": 1.9,
+      "unassigned_component_ids": [
+        "EDO"
+      ]
+    },
+    {
+      "experimental_method": [
+        "X-RAY DIFFRACTION"
+      ],
+      "groups": [
+        "MCAD"
+      ],
+      "ligands": [
+        {
+          "component_id": "FAD",
+          "entity_id": "2",
+          "formula_weight": 0.786,
+          "is_fad_component": true,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE",
+          "roles_by_group": {
+            "MCAD": "cofactor"
+          }
+        }
+      ],
+      "pdb_id": "3MDD",
+      "pocket_geometry_component_ids_by_group": {
+        "MCAD": []
+      },
+      "pocket_geometry_groups": [],
+      "preferred_component_ids_by_group": {
+        "MCAD": []
+      },
+      "preferred_ligand_groups": [],
+      "resolution_angstrom": 2.4,
+      "unassigned_component_ids": []
+    },
+    {
+      "experimental_method": [
+        "X-RAY DIFFRACTION"
+      ],
+      "groups": [
+        "MCAD"
+      ],
+      "ligands": [
+        {
+          "component_id": "CO8",
+          "entity_id": "2",
+          "formula_weight": 0.894,
+          "is_fad_component": false,
+          "name": "OCTANOYL-COENZYME A",
+          "roles_by_group": {
+            "MCAD": "physiological_substrate"
+          }
+        },
+        {
+          "component_id": "FAD",
+          "entity_id": "3",
+          "formula_weight": 0.786,
+          "is_fad_component": true,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE",
+          "roles_by_group": {
+            "MCAD": "cofactor"
+          }
+        }
+      ],
+      "pdb_id": "3MDE",
+      "pocket_geometry_component_ids_by_group": {
+        "MCAD": [
+          "CO8"
+        ]
+      },
+      "pocket_geometry_groups": [
+        "MCAD"
+      ],
+      "preferred_component_ids_by_group": {
+        "MCAD": [
+          "CO8"
+        ]
+      },
+      "preferred_ligand_groups": [
+        "MCAD"
+      ],
+      "resolution_angstrom": 2.4,
+      "unassigned_component_ids": []
+    },
+    {
+      "experimental_method": [
+        "X-RAY DIFFRACTION"
+      ],
+      "groups": [
+        "MCAD"
+      ],
+      "ligands": [
+        {
+          "component_id": "FAD",
+          "entity_id": "2",
+          "formula_weight": 0.786,
+          "is_fad_component": true,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE",
+          "roles_by_group": {
+            "MCAD": "cofactor"
+          }
+        }
+      ],
+      "pdb_id": "4P13",
+      "pocket_geometry_component_ids_by_group": {
+        "MCAD": []
+      },
+      "pocket_geometry_groups": [],
+      "preferred_component_ids_by_group": {
+        "MCAD": []
+      },
+      "preferred_ligand_groups": [],
+      "resolution_angstrom": 1.73,
+      "unassigned_component_ids": []
+    },
+    {
+      "experimental_method": [
+        "X-RAY DIFFRACTION"
+      ],
+      "groups": [
+        "SCAD"
+      ],
+      "ligands": [
+        {
+          "component_id": "FAD",
+          "entity_id": "2",
+          "formula_weight": 0.786,
+          "is_fad_component": true,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE",
+          "roles_by_group": {
+            "SCAD": "cofactor"
+          }
+        },
+        {
+          "component_id": "FMT",
+          "entity_id": "3",
+          "formula_weight": 0.046,
+          "is_fad_component": false,
+          "name": "FORMIC ACID",
+          "roles_by_group": {
+            "SCAD": "unassigned"
+          }
+        }
+      ],
+      "pdb_id": "7Y0A",
+      "pocket_geometry_component_ids_by_group": {
+        "SCAD": []
+      },
+      "pocket_geometry_groups": [],
+      "preferred_component_ids_by_group": {
+        "SCAD": []
+      },
+      "preferred_ligand_groups": [],
+      "resolution_angstrom": 2.317,
+      "unassigned_component_ids": [
+        "FMT"
+      ]
+    },
+    {
+      "experimental_method": [
+        "X-RAY DIFFRACTION"
+      ],
+      "groups": [
+        "SCAD"
+      ],
+      "ligands": [
+        {
+          "component_id": "FAD",
+          "entity_id": "2",
+          "formula_weight": 0.786,
+          "is_fad_component": true,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE",
+          "roles_by_group": {
+            "SCAD": "cofactor"
+          }
+        },
+        {
+          "component_id": "7R3",
+          "entity_id": "3",
+          "formula_weight": 0.451,
+          "is_fad_component": false,
+          "name": "(2S,3R,4R,5S,6R)-2-[4-chloranyl-3-[[4-[(3S)-oxolan-3-yl]oxyphenyl]methyl]phenyl]-6-(hydroxymethyl)oxane-3,4,5-triol",
+          "roles_by_group": {
+            "SCAD": "unassigned"
+          }
+        }
+      ],
+      "pdb_id": "7Y0B",
+      "pocket_geometry_component_ids_by_group": {
+        "SCAD": []
+      },
+      "pocket_geometry_groups": [],
+      "preferred_component_ids_by_group": {
+        "SCAD": []
+      },
+      "preferred_ligand_groups": [],
+      "resolution_angstrom": 2.076,
+      "unassigned_component_ids": [
+        "7R3"
+      ]
+    },
+    {
+      "experimental_method": [
+        "ELECTRON MICROSCOPY"
+      ],
+      "groups": [
+        "VLCAD"
+      ],
+      "ligands": [
+        {
+          "component_id": "FAD",
+          "entity_id": "2",
+          "formula_weight": 0.786,
+          "is_fad_component": true,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE",
+          "roles_by_group": {
+            "VLCAD": "cofactor"
+          }
+        }
+      ],
+      "pdb_id": "8CA1",
+      "pocket_geometry_component_ids_by_group": {
+        "VLCAD": []
+      },
+      "pocket_geometry_groups": [],
+      "preferred_component_ids_by_group": {
+        "VLCAD": []
+      },
+      "preferred_ligand_groups": [],
+      "resolution_angstrom": 4.3,
+      "unassigned_component_ids": []
+    },
+    {
+      "experimental_method": [
+        "ELECTRON MICROSCOPY"
+      ],
+      "groups": [
+        "MCAD"
+      ],
+      "ligands": [
+        {
+          "component_id": "FAD",
+          "entity_id": "2",
+          "formula_weight": 0.786,
+          "is_fad_component": true,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE",
+          "roles_by_group": {
+            "MCAD": "cofactor"
+          }
+        }
+      ],
+      "pdb_id": "8SGP",
+      "pocket_geometry_component_ids_by_group": {
+        "MCAD": []
+      },
+      "pocket_geometry_groups": [],
+      "preferred_component_ids_by_group": {
+        "MCAD": []
+      },
+      "preferred_ligand_groups": [],
+      "resolution_angstrom": 2.69,
+      "unassigned_component_ids": []
+    },
+    {
+      "experimental_method": [
+        "ELECTRON MICROSCOPY"
+      ],
+      "groups": [
+        "IVD"
+      ],
+      "ligands": [
+        {
+          "component_id": "FAD",
+          "entity_id": "2",
+          "formula_weight": 0.786,
+          "is_fad_component": true,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE",
+          "roles_by_group": {
+            "IVD": "cofactor"
+          }
+        }
+      ],
+      "pdb_id": "8SGR",
+      "pocket_geometry_component_ids_by_group": {
+        "IVD": []
+      },
+      "pocket_geometry_groups": [],
+      "preferred_component_ids_by_group": {
+        "IVD": []
+      },
+      "preferred_ligand_groups": [],
+      "resolution_angstrom": 2.84,
+      "unassigned_component_ids": []
+    },
+    {
+      "experimental_method": [
+        "ELECTRON MICROSCOPY"
+      ],
+      "groups": [
+        "SCAD"
+      ],
+      "ligands": [
+        {
+          "component_id": "FAD",
+          "entity_id": "2",
+          "formula_weight": 0.786,
+          "is_fad_component": true,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE",
+          "roles_by_group": {
+            "SCAD": "cofactor"
+          }
+        },
+        {
+          "component_id": "COA",
+          "entity_id": "3",
+          "formula_weight": 0.768,
+          "is_fad_component": false,
+          "name": "COENZYME A",
+          "roles_by_group": {
+            "SCAD": "coa"
+          }
+        }
+      ],
+      "pdb_id": "8SGS",
+      "pocket_geometry_component_ids_by_group": {
+        "SCAD": []
+      },
+      "pocket_geometry_groups": [],
+      "preferred_component_ids_by_group": {
+        "SCAD": []
+      },
+      "preferred_ligand_groups": [],
+      "resolution_angstrom": 3.15,
+      "unassigned_component_ids": []
+    },
+    {
+      "experimental_method": [
+        "X-RAY DIFFRACTION"
+      ],
+      "groups": [
+        "LCAD"
+      ],
+      "ligands": [
+        {
+          "component_id": "FAD",
+          "entity_id": "2",
+          "formula_weight": 0.786,
+          "is_fad_component": true,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE",
+          "roles_by_group": {
+            "LCAD": "cofactor"
+          }
+        }
+      ],
+      "pdb_id": "8W0T",
+      "pocket_geometry_component_ids_by_group": {
+        "LCAD": []
+      },
+      "pocket_geometry_groups": [],
+      "preferred_component_ids_by_group": {
+        "LCAD": []
+      },
+      "preferred_ligand_groups": [],
+      "resolution_angstrom": 2.5,
+      "unassigned_component_ids": []
+    },
+    {
+      "experimental_method": [
+        "X-RAY DIFFRACTION"
+      ],
+      "groups": [
+        "LCAD"
+      ],
+      "ligands": [
+        {
+          "component_id": "FAD",
+          "entity_id": "2",
+          "formula_weight": 0.786,
+          "is_fad_component": true,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE",
+          "roles_by_group": {
+            "LCAD": "cofactor"
+          }
+        },
+        {
+          "component_id": "CAA",
+          "entity_id": "3",
+          "formula_weight": 0.852,
+          "is_fad_component": false,
+          "name": "ACETOACETYL-COENZYME A",
+          "roles_by_group": {
+            "LCAD": "bound_acyl_coa"
+          }
+        }
+      ],
+      "pdb_id": "8W0U",
+      "pocket_geometry_component_ids_by_group": {
+        "LCAD": [
+          "CAA"
+        ]
+      },
+      "pocket_geometry_groups": [
+        "LCAD"
+      ],
+      "preferred_component_ids_by_group": {
+        "LCAD": []
+      },
+      "preferred_ligand_groups": [],
+      "resolution_angstrom": 2.8,
+      "unassigned_component_ids": []
+    },
+    {
+      "experimental_method": [
+        "X-RAY DIFFRACTION"
+      ],
+      "groups": [
+        "LCAD"
+      ],
+      "ligands": [
+        {
+          "component_id": "FAD",
+          "entity_id": "2",
+          "formula_weight": 0.786,
+          "is_fad_component": true,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE",
+          "roles_by_group": {
+            "LCAD": "cofactor"
+          }
+        },
+        {
+          "component_id": "DAO",
+          "entity_id": "3",
+          "formula_weight": 0.2,
+          "is_fad_component": false,
+          "name": "LAURIC ACID",
+          "roles_by_group": {
+            "LCAD": "pocket_ligand"
+          }
+        }
+      ],
+      "pdb_id": "8W0Z",
+      "pocket_geometry_component_ids_by_group": {
+        "LCAD": [
+          "DAO"
+        ]
+      },
+      "pocket_geometry_groups": [
+        "LCAD"
+      ],
+      "preferred_component_ids_by_group": {
+        "LCAD": []
+      },
+      "preferred_ligand_groups": [],
+      "resolution_angstrom": 2.0,
+      "unassigned_component_ids": []
+    },
+    {
+      "experimental_method": [
+        "ELECTRON MICROSCOPY"
+      ],
+      "groups": [
+        "IVD"
+      ],
+      "ligands": [
+        {
+          "component_id": "FAD",
+          "entity_id": "2",
+          "formula_weight": 0.786,
+          "is_fad_component": true,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE",
+          "roles_by_group": {
+            "IVD": "cofactor"
+          }
+        }
+      ],
+      "pdb_id": "9JQ3",
+      "pocket_geometry_component_ids_by_group": {
+        "IVD": []
+      },
+      "pocket_geometry_groups": [],
+      "preferred_component_ids_by_group": {
+        "IVD": []
+      },
+      "preferred_ligand_groups": [],
+      "resolution_angstrom": 2.45,
+      "unassigned_component_ids": []
+    },
+    {
+      "experimental_method": [
+        "ELECTRON MICROSCOPY"
+      ],
+      "groups": [
+        "IVD"
+      ],
+      "ligands": [
+        {
+          "component_id": "BCO",
+          "entity_id": "2",
+          "formula_weight": 0.838,
+          "is_fad_component": false,
+          "name": "Butyryl Coenzyme A",
+          "roles_by_group": {
+            "IVD": "secondary_substrate"
+          }
+        },
+        {
+          "component_id": "FAD",
+          "entity_id": "3",
+          "formula_weight": 0.786,
+          "is_fad_component": true,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE",
+          "roles_by_group": {
+            "IVD": "cofactor"
+          }
+        }
+      ],
+      "pdb_id": "9JQ4",
+      "pocket_geometry_component_ids_by_group": {
+        "IVD": [
+          "BCO"
+        ]
+      },
+      "pocket_geometry_groups": [
+        "IVD"
+      ],
+      "preferred_component_ids_by_group": {
+        "IVD": []
+      },
+      "preferred_ligand_groups": [],
+      "resolution_angstrom": 2.91,
+      "unassigned_component_ids": []
+    },
+    {
+      "experimental_method": [
+        "ELECTRON MICROSCOPY"
+      ],
+      "groups": [
+        "IVD"
+      ],
+      "ligands": [
+        {
+          "component_id": "IVC",
+          "entity_id": "2",
+          "formula_weight": 0.852,
+          "is_fad_component": false,
+          "name": "Isovaleryl-coenzyme A",
+          "roles_by_group": {
+            "IVD": "physiological_substrate"
+          }
+        },
+        {
+          "component_id": "FAD",
+          "entity_id": "3",
+          "formula_weight": 0.786,
+          "is_fad_component": true,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE",
+          "roles_by_group": {
+            "IVD": "cofactor"
+          }
+        }
+      ],
+      "pdb_id": "9JQ5",
+      "pocket_geometry_component_ids_by_group": {
+        "IVD": [
+          "IVC"
+        ]
+      },
+      "pocket_geometry_groups": [
+        "IVD"
+      ],
+      "preferred_component_ids_by_group": {
+        "IVD": [
+          "IVC"
+        ]
+      },
+      "preferred_ligand_groups": [
+        "IVD"
+      ],
+      "resolution_angstrom": 3.35,
+      "unassigned_component_ids": []
+    }
+  ]
+}

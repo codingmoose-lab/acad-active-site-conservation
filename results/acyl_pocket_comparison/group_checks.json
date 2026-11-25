@@ -1,0 +1,159 @@
+{
+  "candidate_groups": [
+    {
+      "entries_with_catalytic_activity": 8,
+      "entries_with_pdb": 1,
+      "excluded_query_entries": 2,
+      "group_id": "IVD",
+      "manual_function_check_required": true,
+      "manual_ligand_check_required": true,
+      "pdb_count": 5,
+      "pdbs_with_nonpolymer": 5,
+      "pdbs_with_pocket_geometry": 2,
+      "pdbs_with_preferred_ligand": 1,
+      "pocket_geometry_pdb_ids": [
+        "9JQ4",
+        "9JQ5"
+      ],
+      "preferred_ligand_pdb_ids": [
+        "9JQ5"
+      ],
+      "preferred_structure_screen": "has_preferred_ligand_structure",
+      "reviewed_entry_count": 8,
+      "sequence_screen": "passes_sequence_source_check",
+      "structure_screen": "passes_pocket_geometry_check",
+      "unavailable_reported_structures": []
+    },
+    {
+      "entries_with_catalytic_activity": 5,
+      "entries_with_pdb": 1,
+      "excluded_query_entries": 4,
+      "group_id": "LCAD",
+      "manual_function_check_required": true,
+      "manual_ligand_check_required": true,
+      "pdb_count": 3,
+      "pdbs_with_nonpolymer": 3,
+      "pdbs_with_pocket_geometry": 2,
+      "pdbs_with_preferred_ligand": 0,
+      "pocket_geometry_pdb_ids": [
+        "8W0U",
+        "8W0Z"
+      ],
+      "preferred_ligand_pdb_ids": [],
+      "preferred_structure_screen": "no_public_preferred_ligand_structure",
+      "reviewed_entry_count": 5,
+      "sequence_screen": "passes_sequence_source_check",
+      "structure_screen": "passes_pocket_geometry_check",
+      "unavailable_reported_structures": []
+    },
+    {
+      "entries_with_catalytic_activity": 11,
+      "entries_with_pdb": 2,
+      "excluded_query_entries": 0,
+      "group_id": "MCAD",
+      "manual_function_check_required": true,
+      "manual_ligand_check_required": true,
+      "pdb_count": 10,
+      "pdbs_with_nonpolymer": 10,
+      "pdbs_with_pocket_geometry": 3,
+      "pdbs_with_preferred_ligand": 2,
+      "pocket_geometry_pdb_ids": [
+        "1EGC",
+        "1UDY",
+        "3MDE"
+      ],
+      "preferred_ligand_pdb_ids": [
+        "1EGC",
+        "3MDE"
+      ],
+      "preferred_structure_screen": "has_preferred_ligand_structure",
+      "reviewed_entry_count": 11,
+      "sequence_screen": "passes_sequence_source_check",
+      "structure_screen": "passes_pocket_geometry_check",
+      "unavailable_reported_structures": []
+    },
+    {
+      "entries_with_catalytic_activity": 6,
+      "entries_with_pdb": 1,
+      "excluded_query_entries": 0,
+      "group_id": "SBCAD",
+      "manual_function_check_required": true,
+      "manual_ligand_check_required": true,
+      "pdb_count": 1,
+      "pdbs_with_nonpolymer": 1,
+      "pdbs_with_pocket_geometry": 0,
+      "pdbs_with_preferred_ligand": 0,
+      "pocket_geometry_pdb_ids": [],
+      "preferred_ligand_pdb_ids": [],
+      "preferred_structure_screen": "no_public_preferred_ligand_structure",
+      "reviewed_entry_count": 6,
+      "sequence_screen": "passes_sequence_source_check",
+      "structure_screen": "no_public_pocket_geometry_structure",
+      "unavailable_reported_structures": []
+    },
+    {
+      "entries_with_catalytic_activity": 6,
+      "entries_with_pdb": 2,
+      "excluded_query_entries": 0,
+      "group_id": "SCAD",
+      "manual_function_check_required": true,
+      "manual_ligand_check_required": true,
+      "pdb_count": 5,
+      "pdbs_with_nonpolymer": 5,
+      "pdbs_with_pocket_geometry": 1,
+      "pdbs_with_preferred_ligand": 0,
+      "pocket_geometry_pdb_ids": [
+        "1JQI"
+      ],
+      "preferred_ligand_pdb_ids": [],
+      "preferred_structure_screen": "no_public_preferred_ligand_structure",
+      "reviewed_entry_count": 6,
+      "sequence_screen": "passes_sequence_source_check",
+      "structure_screen": "passes_pocket_geometry_check",
+      "unavailable_reported_structures": [
+        {
+          "doi": "10.3390/ijms27062657",
+          "pdb_id": "9X3I",
+          "publication": "Bai et al. 2026, International Journal of Molecular Sciences 27:2657",
+          "reason": "not_available_from_rcsb_data_api",
+          "reported_ligand": "butyryl-CoA",
+          "reported_status": "HPUB"
+        },
+        {
+          "doi": "10.3390/ijms27062657",
+          "pdb_id": "9X4S",
+          "publication": "Bai et al. 2026, International Journal of Molecular Sciences 27:2657",
+          "reason": "not_available_from_rcsb_data_api",
+          "reported_ligand": "hexanoyl-CoA",
+          "reported_status": "HPUB"
+        }
+      ]
+    },
+    {
+      "entries_with_catalytic_activity": 4,
+      "entries_with_pdb": 1,
+      "excluded_query_entries": 0,
+      "group_id": "VLCAD",
+      "manual_function_check_required": true,
+      "manual_ligand_check_required": true,
+      "pdb_count": 1,
+      "pdbs_with_nonpolymer": 1,
+      "pdbs_with_pocket_geometry": 0,
+      "pdbs_with_preferred_ligand": 0,
+      "pocket_geometry_pdb_ids": [],
+      "preferred_ligand_pdb_ids": [],
+      "preferred_structure_screen": "no_public_preferred_ligand_structure",
+      "reviewed_entry_count": 4,
+      "sequence_screen": "passes_sequence_source_check",
+      "structure_screen": "no_public_pocket_geometry_structure",
+      "unavailable_reported_structures": []
+    }
+  ],
+  "cross_group_accessions": {},
+  "schema_version": 4,
+  "source_component_roles_sha256": "ed1808e1459892a92b745fbee427027fad8a2209fbf03807215f752db09ab8a9",
+  "source_function_sha256": "3f7ba48974d052e46a711f4e50bb7e99e9dc42ef0e4bda09090ecbbf5a38db5f",
+  "source_ligand_sha256": "dc7e09f9b02e0d25d1b6c68886204dc83d3c8c6b4b8925f263074b7f0547af81",
+  "source_structure_sha256": "c1d91eadea89704d7398042bddbecc527ff2d2b06a7046fb588d423332271292",
+  "warning": "Pocket geometry and preferred-substrate complexes are reported separately. A pocket-geometry structure does not imply a preferred physiological ligand."
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": 3,
+  "default_component_roles": {
+    "FAD": "cofactor",
+    "COS": "coa_like_inhibitor",
+    "COA": "coa"
+  },
+  "group_component_roles": {
+    "SCAD": {
+      "BCO": "physiological_substrate",
+      "CAA": "acyl_coa_inhibitor"
+    },
+    "MCAD": {
+      "CO8": "physiological_substrate",
+      "CS8": "substrate_analogue"
+    },
+    "LCAD": {
+      "CAA": "bound_acyl_coa",
+      "DAO": "pocket_ligand"
+    },
+    "IVD": {
+      "IVC": "physiological_substrate",
+      "BCO": "secondary_substrate"
+    },
+    "SBCAD": {
+      "COS": "coa_like_inhibitor"
+    },
+    "VLCAD": {}
+  },
+  "pocket_geometry_roles": [
+    "physiological_substrate",
+    "secondary_substrate",
+    "substrate_analogue",
+    "bound_acyl_coa",
+    "pocket_ligand",
+    "acyl_coa_inhibitor"
+  ],
+  "preferred_ligand_roles": [
+    "physiological_substrate"
+  ],
+  "notes": {
+    "BCO": "butyryl-CoA",
+    "CO8": "octanoyl-CoA",
+    "IVC": "isovaleryl-CoA",
+    "CS8": "3-thiaoctanoyl-CoA",
+    "CAA": "acetoacetyl-CoA",
+    "COS": "coenzyme A persulfide",
+    "COA": "coenzyme A",
+    "DAO": "lauric acid"
+  }
+}

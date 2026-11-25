@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "contact_threshold_angstrom": 4.0,
+  "sensitivity_thresholds_angstrom": [3.5, 4.5, 5.0],
+  "groups": {
+    "SCAD": {
+      "pdb_id": "1JQI",
+      "uniprot_accession": "P15651",
+      "substrate_component": "CAA",
+      "substrate_auth_chain": "A",
+      "cofactor_component": "FAD",
+      "cofactor_auth_chain": "A",
+      "catalytic_base_uniprot": 392,
+      "engineered_uniprot_positions": [],
+      "structure_use": "acyl-pocket geometry from inhibitor-bound wild-type structure"
+    },
+    "MCAD": {
+      "pdb_id": "3MDE",
+      "uniprot_accession": "P41367",
+      "substrate_component": "CO8",
+      "substrate_auth_chain": "A",
+      "cofactor_component": "FAD",
+      "cofactor_auth_chain": "A",
+      "catalytic_base_uniprot": 401,
+      "engineered_uniprot_positions": [],
+      "structure_use": "octanoyl-CoA-bound wild-type structure"
+    },
+    "LCAD": {
+      "pdb_id": "8W0U",
+      "uniprot_accession": "P28330",
+      "substrate_component": "CAA",
+      "substrate_auth_chain": "A",
+      "cofactor_component": "FAD",
+      "cofactor_auth_chain": "A",
+      "catalytic_base_uniprot": 291,
+      "engineered_uniprot_positions": [],
+      "structure_use": "bound acyl-CoA pocket geometry from wild-type structure"
+    },
+    "IVD": {
+      "pdb_id": "9JQ5",
+      "uniprot_accession": "P26440",
+      "substrate_component": "IVC",
+      "substrate_auth_chain": "A",
+      "cofactor_component": "FAD",
+      "cofactor_auth_chain": "A",
+      "catalytic_base_uniprot": 286,
+      "engineered_uniprot_positions": [286],
+      "structure_use": "isovaleryl-CoA pocket geometry from E286A substrate-trapping structure"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "component_files": {
+    "CAA": {
+      "path": "data/structures/components/CAA.cif",
+      "sha256": "a56cb816123da058aff922c738c23e8abfdc7d1ee65d56f323c5e62ec2b1baf9"
+    },
+    "CO8": {
+      "path": "data/structures/components/CO8.cif",
+      "sha256": "253eabcb8c12aa1f1c84daf6fc695cca696cc361f44127b9afe5a4e696424c33"
+    },
+    "FAD": {
+      "path": "data/structures/components/FAD.cif",
+      "sha256": "85fc5af9d315a3cdbfb0efe1c30dc1aa7d227ddc8fa9b3054de81f1ffe4d0851"
+    },
+    "IVC": {
+      "path": "data/structures/components/IVC.cif",
+      "sha256": "ec24fc44c2d07d0b0c29c2856bdba3251acb10a9d7c419f8926176c07dd043f9"
+    }
+  },
+  "coordinate_files": {
+    "1JQI": {
+      "path": "data/structures/pdb/1JQI.cif",
+      "sha256": "169e65ff11983a6d8effa145ed4ae306b13408bfa7fe2f955dde8c03b513350f"
+    },
+    "3MDE": {
+      "path": "data/structures/pdb/3MDE.cif",
+      "sha256": "8bb1a1bbab952ca7fff83de7861254078b53be3f7135c120db83803f0425a378"
+    },
+    "8W0U": {
+      "path": "data/structures/pdb/8W0U.cif",
+      "sha256": "707fac5b3a01b77e4564d5085f605b6a3447fe248495e7aa8331f6c0dcbe9b25"
+    },
+    "9JQ5": {
+      "path": "data/structures/pdb/9JQ5.cif",
+      "sha256": "abd0817325a60b2df497fa809781d0b7638ee4a2fb5d437d84feb59c2cc6f8fb"
+    }
+  },
+  "schema_version": 1,
+  "source_config_sha256": "0dc8b9f3b707ab1fa9eeea94162f090478be0be4d4872b831de414f179aa8ef6"
+}

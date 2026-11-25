@@ -1,0 +1,179 @@
+{
+  "candidate_groups": [
+    {
+      "candidate_structure_count": 2,
+      "candidate_structures": [
+        {
+          "evidence_level": "pocket_geometry_only",
+          "experimental_method": [
+            "ELECTRON MICROSCOPY"
+          ],
+          "pdb_id": "9JQ4",
+          "pocket_geometry_component_ids": [
+            "BCO"
+          ],
+          "preferred_component_ids": [],
+          "resolution_angstrom": 2.91
+        },
+        {
+          "evidence_level": "preferred_ligand",
+          "experimental_method": [
+            "ELECTRON MICROSCOPY"
+          ],
+          "pdb_id": "9JQ5",
+          "pocket_geometry_component_ids": [
+            "IVC"
+          ],
+          "preferred_component_ids": [
+            "IVC"
+          ],
+          "resolution_angstrom": 3.35
+        }
+      ],
+      "group_id": "IVD",
+      "preferred_structure_count": 1,
+      "source_check": "has_pocket_geometry_structure",
+      "unavailable_reported_structures": []
+    },
+    {
+      "candidate_structure_count": 2,
+      "candidate_structures": [
+        {
+          "evidence_level": "pocket_geometry_only",
+          "experimental_method": [
+            "X-RAY DIFFRACTION"
+          ],
+          "pdb_id": "8W0U",
+          "pocket_geometry_component_ids": [
+            "CAA"
+          ],
+          "preferred_component_ids": [],
+          "resolution_angstrom": 2.8
+        },
+        {
+          "evidence_level": "pocket_geometry_only",
+          "experimental_method": [
+            "X-RAY DIFFRACTION"
+          ],
+          "pdb_id": "8W0Z",
+          "pocket_geometry_component_ids": [
+            "DAO"
+          ],
+          "preferred_component_ids": [],
+          "resolution_angstrom": 2.0
+        }
+      ],
+      "group_id": "LCAD",
+      "preferred_structure_count": 0,
+      "source_check": "has_pocket_geometry_structure",
+      "unavailable_reported_structures": []
+    },
+    {
+      "candidate_structure_count": 3,
+      "candidate_structures": [
+        {
+          "evidence_level": "preferred_ligand",
+          "experimental_method": [
+            "X-RAY DIFFRACTION"
+          ],
+          "pdb_id": "1EGC",
+          "pocket_geometry_component_ids": [
+            "CO8"
+          ],
+          "preferred_component_ids": [
+            "CO8"
+          ],
+          "resolution_angstrom": 2.6
+        },
+        {
+          "evidence_level": "pocket_geometry_only",
+          "experimental_method": [
+            "X-RAY DIFFRACTION"
+          ],
+          "pdb_id": "1UDY",
+          "pocket_geometry_component_ids": [
+            "CS8"
+          ],
+          "preferred_component_ids": [],
+          "resolution_angstrom": 2.4
+        },
+        {
+          "evidence_level": "preferred_ligand",
+          "experimental_method": [
+            "X-RAY DIFFRACTION"
+          ],
+          "pdb_id": "3MDE",
+          "pocket_geometry_component_ids": [
+            "CO8"
+          ],
+          "preferred_component_ids": [
+            "CO8"
+          ],
+          "resolution_angstrom": 2.4
+        }
+      ],
+      "group_id": "MCAD",
+      "preferred_structure_count": 2,
+      "source_check": "has_pocket_geometry_structure",
+      "unavailable_reported_structures": []
+    },
+    {
+      "candidate_structure_count": 0,
+      "candidate_structures": [],
+      "group_id": "SBCAD",
+      "preferred_structure_count": 0,
+      "source_check": "no_public_pocket_geometry_structure",
+      "unavailable_reported_structures": []
+    },
+    {
+      "candidate_structure_count": 1,
+      "candidate_structures": [
+        {
+          "evidence_level": "pocket_geometry_only",
+          "experimental_method": [
+            "X-RAY DIFFRACTION"
+          ],
+          "pdb_id": "1JQI",
+          "pocket_geometry_component_ids": [
+            "CAA"
+          ],
+          "preferred_component_ids": [],
+          "resolution_angstrom": 2.25
+        }
+      ],
+      "group_id": "SCAD",
+      "preferred_structure_count": 0,
+      "source_check": "has_pocket_geometry_structure",
+      "unavailable_reported_structures": [
+        {
+          "doi": "10.3390/ijms27062657",
+          "pdb_id": "9X3I",
+          "publication": "Bai et al. 2026, International Journal of Molecular Sciences 27:2657",
+          "reason": "not_available_from_rcsb_data_api",
+          "reported_ligand": "butyryl-CoA",
+          "reported_status": "HPUB"
+        },
+        {
+          "doi": "10.3390/ijms27062657",
+          "pdb_id": "9X4S",
+          "publication": "Bai et al. 2026, International Journal of Molecular Sciences 27:2657",
+          "reason": "not_available_from_rcsb_data_api",
+          "reported_ligand": "hexanoyl-CoA",
+          "reported_status": "HPUB"
+        }
+      ]
+    },
+    {
+      "candidate_structure_count": 0,
+      "candidate_structures": [],
+      "group_id": "VLCAD",
+      "preferred_structure_count": 0,
+      "source_check": "no_public_pocket_geometry_structure",
+      "unavailable_reported_structures": []
+    }
+  ],
+  "manual_structure_choice_required": true,
+  "note": "Candidate structures define acyl-pocket geometry. Preferred-ligand complexes are marked separately when public coordinates are available.",
+  "schema_version": 3,
+  "source_group_sha256": "57aa69b1a123c0e33aa1222ce2afa18108d15a1fa8dc327e89e8e365edfb5a0e"
+}

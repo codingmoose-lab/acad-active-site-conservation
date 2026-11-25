@@ -1,0 +1,874 @@
+{
+  "candidate_groups": [
+    {
+      "added_pdb_ids": [],
+      "function_pdb_ids": [
+        "1JQI",
+        "2VIG",
+        "7Y0A",
+        "7Y0B",
+        "8SGS"
+      ],
+      "group_id": "SCAD",
+      "pdb_count": 5,
+      "pdb_ids": [
+        "1JQI",
+        "2VIG",
+        "7Y0A",
+        "7Y0B",
+        "8SGS"
+      ],
+      "unavailable_reported_structures": [
+        {
+          "doi": "10.3390/ijms27062657",
+          "pdb_id": "9X3I",
+          "publication": "Bai et al. 2026, International Journal of Molecular Sciences 27:2657",
+          "reason": "not_available_from_rcsb_data_api",
+          "reported_ligand": "butyryl-CoA",
+          "reported_status": "HPUB"
+        },
+        {
+          "doi": "10.3390/ijms27062657",
+          "pdb_id": "9X4S",
+          "publication": "Bai et al. 2026, International Journal of Molecular Sciences 27:2657",
+          "reason": "not_available_from_rcsb_data_api",
+          "reported_ligand": "hexanoyl-CoA",
+          "reported_status": "HPUB"
+        }
+      ]
+    },
+    {
+      "added_pdb_ids": [],
+      "function_pdb_ids": [
+        "1EGC",
+        "1EGD",
+        "1EGE",
+        "1T9G",
+        "1UDY",
+        "2A1T",
+        "3MDD",
+        "3MDE",
+        "4P13",
+        "8SGP"
+      ],
+      "group_id": "MCAD",
+      "pdb_count": 10,
+      "pdb_ids": [
+        "1EGC",
+        "1EGD",
+        "1EGE",
+        "1T9G",
+        "1UDY",
+        "2A1T",
+        "3MDD",
+        "3MDE",
+        "4P13",
+        "8SGP"
+      ],
+      "unavailable_reported_structures": []
+    },
+    {
+      "added_pdb_ids": [],
+      "function_pdb_ids": [
+        "8W0T",
+        "8W0U",
+        "8W0Z"
+      ],
+      "group_id": "LCAD",
+      "pdb_count": 3,
+      "pdb_ids": [
+        "8W0T",
+        "8W0U",
+        "8W0Z"
+      ],
+      "unavailable_reported_structures": []
+    },
+    {
+      "added_pdb_ids": [],
+      "function_pdb_ids": [
+        "8CA1"
+      ],
+      "group_id": "VLCAD",
+      "pdb_count": 1,
+      "pdb_ids": [
+        "8CA1"
+      ],
+      "unavailable_reported_structures": []
+    },
+    {
+      "added_pdb_ids": [],
+      "function_pdb_ids": [
+        "1IVH",
+        "8SGR",
+        "9JQ3",
+        "9JQ4",
+        "9JQ5"
+      ],
+      "group_id": "IVD",
+      "pdb_count": 5,
+      "pdb_ids": [
+        "1IVH",
+        "8SGR",
+        "9JQ3",
+        "9JQ4",
+        "9JQ5"
+      ],
+      "unavailable_reported_structures": []
+    },
+    {
+      "added_pdb_ids": [],
+      "function_pdb_ids": [
+        "2JIF"
+      ],
+      "group_id": "SBCAD",
+      "pdb_count": 1,
+      "pdb_ids": [
+        "2JIF"
+      ],
+      "unavailable_reported_structures": []
+    }
+  ],
+  "schema_version": 3,
+  "source": "RCSB PDB Data API",
+  "source_function_sha256": "3f7ba48974d052e46a711f4e50bb7e99e9dc42ef0e4bda09090ecbbf5a38db5f",
+  "source_structure_additions_sha256": "45b9ffa81e57f1b1320366fc29654d334a9f522fa2f29fd0ae9a6e9b7af44f4b",
+  "structures": {
+    "1EGC": {
+      "deposit_date": "1996-04-11T00:00:00.000+00:00",
+      "experimental_method": [
+        "X-RAY DIFFRACTION"
+      ],
+      "initial_release_date": "1997-11-12T00:00:00.000+00:00",
+      "ligands": [
+        {
+          "component_id": "CO8",
+          "entity_id": "2",
+          "formula_weight": 0.894,
+          "name": "OCTANOYL-COENZYME A"
+        },
+        {
+          "component_id": "FAD",
+          "entity_id": "3",
+          "formula_weight": 0.786,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE"
+        }
+      ],
+      "nonpolymer_entity_ids": [
+        "2",
+        "3"
+      ],
+      "pdb_id": "1EGC",
+      "polymer_entity_ids": [
+        "1"
+      ],
+      "resolution_angstrom": 2.6,
+      "structure_determination_methodology": "experimental"
+    },
+    "1EGD": {
+      "deposit_date": "1996-04-11T00:00:00.000+00:00",
+      "experimental_method": [
+        "X-RAY DIFFRACTION"
+      ],
+      "initial_release_date": "1997-06-16T00:00:00.000+00:00",
+      "ligands": [
+        {
+          "component_id": "FAD",
+          "entity_id": "2",
+          "formula_weight": 0.786,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE"
+        }
+      ],
+      "nonpolymer_entity_ids": [
+        "2"
+      ],
+      "pdb_id": "1EGD",
+      "polymer_entity_ids": [
+        "1"
+      ],
+      "resolution_angstrom": 2.4,
+      "structure_determination_methodology": "experimental"
+    },
+    "1EGE": {
+      "deposit_date": "1996-04-11T00:00:00.000+00:00",
+      "experimental_method": [
+        "X-RAY DIFFRACTION"
+      ],
+      "initial_release_date": "1997-06-16T00:00:00.000+00:00",
+      "ligands": [
+        {
+          "component_id": "FAD",
+          "entity_id": "2",
+          "formula_weight": 0.786,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE"
+        }
+      ],
+      "nonpolymer_entity_ids": [
+        "2"
+      ],
+      "pdb_id": "1EGE",
+      "polymer_entity_ids": [
+        "1"
+      ],
+      "resolution_angstrom": 2.75,
+      "structure_determination_methodology": "experimental"
+    },
+    "1IVH": {
+      "deposit_date": "1997-05-15T00:00:00.000+00:00",
+      "experimental_method": [
+        "X-RAY DIFFRACTION"
+      ],
+      "initial_release_date": "1998-05-20T00:00:00.000+00:00",
+      "ligands": [
+        {
+          "component_id": "FAD",
+          "entity_id": "2",
+          "formula_weight": 0.786,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE"
+        },
+        {
+          "component_id": "COS",
+          "entity_id": "3",
+          "formula_weight": 0.8,
+          "name": "COENZYME A PERSULFIDE"
+        }
+      ],
+      "nonpolymer_entity_ids": [
+        "2",
+        "3"
+      ],
+      "pdb_id": "1IVH",
+      "polymer_entity_ids": [
+        "1"
+      ],
+      "resolution_angstrom": 2.6,
+      "structure_determination_methodology": "experimental"
+    },
+    "1JQI": {
+      "deposit_date": "2001-08-07T00:00:00.000+00:00",
+      "experimental_method": [
+        "X-RAY DIFFRACTION"
+      ],
+      "initial_release_date": "2002-02-13T00:00:00.000+00:00",
+      "ligands": [
+        {
+          "component_id": "CAA",
+          "entity_id": "2",
+          "formula_weight": 0.852,
+          "name": "ACETOACETYL-COENZYME A"
+        },
+        {
+          "component_id": "FAD",
+          "entity_id": "3",
+          "formula_weight": 0.786,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE"
+        }
+      ],
+      "nonpolymer_entity_ids": [
+        "2",
+        "3"
+      ],
+      "pdb_id": "1JQI",
+      "polymer_entity_ids": [
+        "1"
+      ],
+      "resolution_angstrom": 2.25,
+      "structure_determination_methodology": "experimental"
+    },
+    "1T9G": {
+      "deposit_date": "2004-05-17T00:00:00.000+00:00",
+      "experimental_method": [
+        "X-RAY DIFFRACTION"
+      ],
+      "initial_release_date": "2004-06-08T00:00:00.000+00:00",
+      "ligands": [
+        {
+          "component_id": "FAD",
+          "entity_id": "4",
+          "formula_weight": 0.786,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE"
+        },
+        {
+          "component_id": "AMP",
+          "entity_id": "5",
+          "formula_weight": 0.347,
+          "name": "ADENOSINE MONOPHOSPHATE"
+        }
+      ],
+      "nonpolymer_entity_ids": [
+        "4",
+        "5"
+      ],
+      "pdb_id": "1T9G",
+      "polymer_entity_ids": [
+        "1",
+        "2",
+        "3"
+      ],
+      "resolution_angstrom": 2.9,
+      "structure_determination_methodology": "experimental"
+    },
+    "1UDY": {
+      "deposit_date": "2003-05-07T00:00:00.000+00:00",
+      "experimental_method": [
+        "X-RAY DIFFRACTION"
+      ],
+      "initial_release_date": "2003-12-09T00:00:00.000+00:00",
+      "ligands": [
+        {
+          "component_id": "FAD",
+          "entity_id": "2",
+          "formula_weight": 0.786,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE"
+        },
+        {
+          "component_id": "CS8",
+          "entity_id": "3",
+          "formula_weight": 0.912,
+          "name": "3-THIAOCTANOYL-COENZYME A"
+        }
+      ],
+      "nonpolymer_entity_ids": [
+        "2",
+        "3"
+      ],
+      "pdb_id": "1UDY",
+      "polymer_entity_ids": [
+        "1"
+      ],
+      "resolution_angstrom": 2.4,
+      "structure_determination_methodology": "experimental"
+    },
+    "2A1T": {
+      "deposit_date": "2005-06-21T00:00:00.000+00:00",
+      "experimental_method": [
+        "X-RAY DIFFRACTION"
+      ],
+      "initial_release_date": "2005-07-05T00:00:00.000+00:00",
+      "ligands": [
+        {
+          "component_id": "FAD",
+          "entity_id": "4",
+          "formula_weight": 0.786,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE"
+        },
+        {
+          "component_id": "AMP",
+          "entity_id": "5",
+          "formula_weight": 0.347,
+          "name": "ADENOSINE MONOPHOSPHATE"
+        }
+      ],
+      "nonpolymer_entity_ids": [
+        "4",
+        "5"
+      ],
+      "pdb_id": "2A1T",
+      "polymer_entity_ids": [
+        "1",
+        "2",
+        "3"
+      ],
+      "resolution_angstrom": 2.8,
+      "structure_determination_methodology": "experimental"
+    },
+    "2JIF": {
+      "deposit_date": "2007-02-28T00:00:00.000+00:00",
+      "experimental_method": [
+        "X-RAY DIFFRACTION"
+      ],
+      "initial_release_date": "2007-04-03T00:00:00.000+00:00",
+      "ligands": [
+        {
+          "component_id": "FAD",
+          "entity_id": "2",
+          "formula_weight": 0.786,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE"
+        },
+        {
+          "component_id": "COS",
+          "entity_id": "3",
+          "formula_weight": 0.8,
+          "name": "COENZYME A PERSULFIDE"
+        },
+        {
+          "component_id": "EDO",
+          "entity_id": "4",
+          "formula_weight": 0.062,
+          "name": "1,2-ETHANEDIOL"
+        },
+        {
+          "component_id": "CL",
+          "entity_id": "5",
+          "formula_weight": 0.035,
+          "name": "CHLORIDE ION"
+        }
+      ],
+      "nonpolymer_entity_ids": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "pdb_id": "2JIF",
+      "polymer_entity_ids": [
+        "1"
+      ],
+      "resolution_angstrom": 2.0,
+      "structure_determination_methodology": "experimental"
+    },
+    "2VIG": {
+      "deposit_date": "2007-11-30T00:00:00.000+00:00",
+      "experimental_method": [
+        "X-RAY DIFFRACTION"
+      ],
+      "initial_release_date": "2007-12-25T00:00:00.000+00:00",
+      "ligands": [
+        {
+          "component_id": "FAD",
+          "entity_id": "2",
+          "formula_weight": 0.786,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE"
+        },
+        {
+          "component_id": "EDO",
+          "entity_id": "3",
+          "formula_weight": 0.062,
+          "name": "1,2-ETHANEDIOL"
+        },
+        {
+          "component_id": "COS",
+          "entity_id": "4",
+          "formula_weight": 0.8,
+          "name": "COENZYME A PERSULFIDE"
+        }
+      ],
+      "nonpolymer_entity_ids": [
+        "2",
+        "3",
+        "4"
+      ],
+      "pdb_id": "2VIG",
+      "polymer_entity_ids": [
+        "1"
+      ],
+      "resolution_angstrom": 1.9,
+      "structure_determination_methodology": "experimental"
+    },
+    "3MDD": {
+      "deposit_date": "1994-07-13T00:00:00.000+00:00",
+      "experimental_method": [
+        "X-RAY DIFFRACTION"
+      ],
+      "initial_release_date": "1994-09-30T00:00:00.000+00:00",
+      "ligands": [
+        {
+          "component_id": "FAD",
+          "entity_id": "2",
+          "formula_weight": 0.786,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE"
+        }
+      ],
+      "nonpolymer_entity_ids": [
+        "2"
+      ],
+      "pdb_id": "3MDD",
+      "polymer_entity_ids": [
+        "1"
+      ],
+      "resolution_angstrom": 2.4,
+      "structure_determination_methodology": "experimental"
+    },
+    "3MDE": {
+      "deposit_date": "1994-07-13T00:00:00.000+00:00",
+      "experimental_method": [
+        "X-RAY DIFFRACTION"
+      ],
+      "initial_release_date": "1994-09-30T00:00:00.000+00:00",
+      "ligands": [
+        {
+          "component_id": "CO8",
+          "entity_id": "2",
+          "formula_weight": 0.894,
+          "name": "OCTANOYL-COENZYME A"
+        },
+        {
+          "component_id": "FAD",
+          "entity_id": "3",
+          "formula_weight": 0.786,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE"
+        }
+      ],
+      "nonpolymer_entity_ids": [
+        "2",
+        "3"
+      ],
+      "pdb_id": "3MDE",
+      "polymer_entity_ids": [
+        "1"
+      ],
+      "resolution_angstrom": 2.4,
+      "structure_determination_methodology": "experimental"
+    },
+    "4P13": {
+      "deposit_date": "2014-02-24T00:00:00.000+00:00",
+      "experimental_method": [
+        "X-RAY DIFFRACTION"
+      ],
+      "initial_release_date": "2015-03-18T00:00:00.000+00:00",
+      "ligands": [
+        {
+          "component_id": "FAD",
+          "entity_id": "2",
+          "formula_weight": 0.786,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE"
+        }
+      ],
+      "nonpolymer_entity_ids": [
+        "2"
+      ],
+      "pdb_id": "4P13",
+      "polymer_entity_ids": [
+        "1"
+      ],
+      "resolution_angstrom": 1.73,
+      "structure_determination_methodology": "experimental"
+    },
+    "7Y0A": {
+      "deposit_date": "2022-06-04T00:00:00.000+00:00",
+      "experimental_method": [
+        "X-RAY DIFFRACTION"
+      ],
+      "initial_release_date": "2023-07-05T00:00:00.000+00:00",
+      "ligands": [
+        {
+          "component_id": "FAD",
+          "entity_id": "2",
+          "formula_weight": 0.786,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE"
+        },
+        {
+          "component_id": "FMT",
+          "entity_id": "3",
+          "formula_weight": 0.046,
+          "name": "FORMIC ACID"
+        }
+      ],
+      "nonpolymer_entity_ids": [
+        "2",
+        "3"
+      ],
+      "pdb_id": "7Y0A",
+      "polymer_entity_ids": [
+        "1"
+      ],
+      "resolution_angstrom": 2.317,
+      "structure_determination_methodology": "experimental"
+    },
+    "7Y0B": {
+      "deposit_date": "2022-06-04T00:00:00.000+00:00",
+      "experimental_method": [
+        "X-RAY DIFFRACTION"
+      ],
+      "initial_release_date": "2023-07-05T00:00:00.000+00:00",
+      "ligands": [
+        {
+          "component_id": "FAD",
+          "entity_id": "2",
+          "formula_weight": 0.786,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE"
+        },
+        {
+          "component_id": "7R3",
+          "entity_id": "3",
+          "formula_weight": 0.451,
+          "name": "(2S,3R,4R,5S,6R)-2-[4-chloranyl-3-[[4-[(3S)-oxolan-3-yl]oxyphenyl]methyl]phenyl]-6-(hydroxymethyl)oxane-3,4,5-triol"
+        }
+      ],
+      "nonpolymer_entity_ids": [
+        "2",
+        "3"
+      ],
+      "pdb_id": "7Y0B",
+      "polymer_entity_ids": [
+        "1"
+      ],
+      "resolution_angstrom": 2.076,
+      "structure_determination_methodology": "experimental"
+    },
+    "8CA1": {
+      "deposit_date": "2023-01-24T00:00:00.000+00:00",
+      "experimental_method": [
+        "ELECTRON MICROSCOPY"
+      ],
+      "initial_release_date": "2023-12-20T00:00:00.000+00:00",
+      "ligands": [
+        {
+          "component_id": "FAD",
+          "entity_id": "2",
+          "formula_weight": 0.786,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE"
+        }
+      ],
+      "nonpolymer_entity_ids": [
+        "2"
+      ],
+      "pdb_id": "8CA1",
+      "polymer_entity_ids": [
+        "1"
+      ],
+      "resolution_angstrom": 4.3,
+      "structure_determination_methodology": "experimental"
+    },
+    "8SGP": {
+      "deposit_date": "2023-04-12T00:00:00.000+00:00",
+      "experimental_method": [
+        "ELECTRON MICROSCOPY"
+      ],
+      "initial_release_date": "2024-02-21T00:00:00.000+00:00",
+      "ligands": [
+        {
+          "component_id": "FAD",
+          "entity_id": "2",
+          "formula_weight": 0.786,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE"
+        }
+      ],
+      "nonpolymer_entity_ids": [
+        "2"
+      ],
+      "pdb_id": "8SGP",
+      "polymer_entity_ids": [
+        "1"
+      ],
+      "resolution_angstrom": 2.69,
+      "structure_determination_methodology": "experimental"
+    },
+    "8SGR": {
+      "deposit_date": "2023-04-13T00:00:00.000+00:00",
+      "experimental_method": [
+        "ELECTRON MICROSCOPY"
+      ],
+      "initial_release_date": "2024-02-21T00:00:00.000+00:00",
+      "ligands": [
+        {
+          "component_id": "FAD",
+          "entity_id": "2",
+          "formula_weight": 0.786,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE"
+        }
+      ],
+      "nonpolymer_entity_ids": [
+        "2"
+      ],
+      "pdb_id": "8SGR",
+      "polymer_entity_ids": [
+        "1"
+      ],
+      "resolution_angstrom": 2.84,
+      "structure_determination_methodology": "experimental"
+    },
+    "8SGS": {
+      "deposit_date": "2023-04-13T00:00:00.000+00:00",
+      "experimental_method": [
+        "ELECTRON MICROSCOPY"
+      ],
+      "initial_release_date": "2024-02-21T00:00:00.000+00:00",
+      "ligands": [
+        {
+          "component_id": "FAD",
+          "entity_id": "2",
+          "formula_weight": 0.786,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE"
+        },
+        {
+          "component_id": "COA",
+          "entity_id": "3",
+          "formula_weight": 0.768,
+          "name": "COENZYME A"
+        }
+      ],
+      "nonpolymer_entity_ids": [
+        "2",
+        "3"
+      ],
+      "pdb_id": "8SGS",
+      "polymer_entity_ids": [
+        "1"
+      ],
+      "resolution_angstrom": 3.15,
+      "structure_determination_methodology": "experimental"
+    },
+    "8W0T": {
+      "deposit_date": "2024-02-14T00:00:00.000+00:00",
+      "experimental_method": [
+        "X-RAY DIFFRACTION"
+      ],
+      "initial_release_date": "2024-06-19T00:00:00.000+00:00",
+      "ligands": [
+        {
+          "component_id": "FAD",
+          "entity_id": "2",
+          "formula_weight": 0.786,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE"
+        }
+      ],
+      "nonpolymer_entity_ids": [
+        "2"
+      ],
+      "pdb_id": "8W0T",
+      "polymer_entity_ids": [
+        "1"
+      ],
+      "resolution_angstrom": 2.5,
+      "structure_determination_methodology": "experimental"
+    },
+    "8W0U": {
+      "deposit_date": "2024-02-14T00:00:00.000+00:00",
+      "experimental_method": [
+        "X-RAY DIFFRACTION"
+      ],
+      "initial_release_date": "2024-06-19T00:00:00.000+00:00",
+      "ligands": [
+        {
+          "component_id": "FAD",
+          "entity_id": "2",
+          "formula_weight": 0.786,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE"
+        },
+        {
+          "component_id": "CAA",
+          "entity_id": "3",
+          "formula_weight": 0.852,
+          "name": "ACETOACETYL-COENZYME A"
+        }
+      ],
+      "nonpolymer_entity_ids": [
+        "2",
+        "3"
+      ],
+      "pdb_id": "8W0U",
+      "polymer_entity_ids": [
+        "1"
+      ],
+      "resolution_angstrom": 2.8,
+      "structure_determination_methodology": "experimental"
+    },
+    "8W0Z": {
+      "deposit_date": "2024-02-14T00:00:00.000+00:00",
+      "experimental_method": [
+        "X-RAY DIFFRACTION"
+      ],
+      "initial_release_date": "2024-06-19T00:00:00.000+00:00",
+      "ligands": [
+        {
+          "component_id": "FAD",
+          "entity_id": "2",
+          "formula_weight": 0.786,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE"
+        },
+        {
+          "component_id": "DAO",
+          "entity_id": "3",
+          "formula_weight": 0.2,
+          "name": "LAURIC ACID"
+        }
+      ],
+      "nonpolymer_entity_ids": [
+        "2",
+        "3"
+      ],
+      "pdb_id": "8W0Z",
+      "polymer_entity_ids": [
+        "1"
+      ],
+      "resolution_angstrom": 2.0,
+      "structure_determination_methodology": "experimental"
+    },
+    "9JQ3": {
+      "deposit_date": "2024-09-27T00:00:00.000+00:00",
+      "experimental_method": [
+        "ELECTRON MICROSCOPY"
+      ],
+      "initial_release_date": "2025-06-11T00:00:00.000+00:00",
+      "ligands": [
+        {
+          "component_id": "FAD",
+          "entity_id": "2",
+          "formula_weight": 0.786,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE"
+        }
+      ],
+      "nonpolymer_entity_ids": [
+        "2"
+      ],
+      "pdb_id": "9JQ3",
+      "polymer_entity_ids": [
+        "1"
+      ],
+      "resolution_angstrom": 2.45,
+      "structure_determination_methodology": "experimental"
+    },
+    "9JQ4": {
+      "deposit_date": "2024-09-27T00:00:00.000+00:00",
+      "experimental_method": [
+        "ELECTRON MICROSCOPY"
+      ],
+      "initial_release_date": "2025-06-11T00:00:00.000+00:00",
+      "ligands": [
+        {
+          "component_id": "BCO",
+          "entity_id": "2",
+          "formula_weight": 0.838,
+          "name": "Butyryl Coenzyme A"
+        },
+        {
+          "component_id": "FAD",
+          "entity_id": "3",
+          "formula_weight": 0.786,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE"
+        }
+      ],
+      "nonpolymer_entity_ids": [
+        "2",
+        "3"
+      ],
+      "pdb_id": "9JQ4",
+      "polymer_entity_ids": [
+        "1"
+      ],
+      "resolution_angstrom": 2.91,
+      "structure_determination_methodology": "experimental"
+    },
+    "9JQ5": {
+      "deposit_date": "2024-09-27T00:00:00.000+00:00",
+      "experimental_method": [
+        "ELECTRON MICROSCOPY"
+      ],
+      "initial_release_date": "2025-06-11T00:00:00.000+00:00",
+      "ligands": [
+        {
+          "component_id": "IVC",
+          "entity_id": "2",
+          "formula_weight": 0.852,
+          "name": "Isovaleryl-coenzyme A"
+        },
+        {
+          "component_id": "FAD",
+          "entity_id": "3",
+          "formula_weight": 0.786,
+          "name": "FLAVIN-ADENINE DINUCLEOTIDE"
+        }
+      ],
+      "nonpolymer_entity_ids": [
+        "2",
+        "3"
+      ],
+      "pdb_id": "9JQ5",
+      "polymer_entity_ids": [
+        "1"
+      ],
+      "resolution_angstrom": 3.35,
+      "structure_determination_methodology": "experimental"
+    }
+  }
+}

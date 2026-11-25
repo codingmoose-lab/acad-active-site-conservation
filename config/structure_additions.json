@@ -1,0 +1,23 @@
+{
+  "schema_version": 2,
+  "groups": {
+    "SCAD": [
+      {
+        "pdb_id": "9X3I",
+        "publication": "Bai et al. 2026, International Journal of Molecular Sciences 27:2657",
+        "doi": "10.3390/ijms27062657",
+        "required": false,
+        "reported_status": "HPUB",
+        "reported_ligand": "butyryl-CoA"
+      },
+      {
+        "pdb_id": "9X4S",
+        "publication": "Bai et al. 2026, International Journal of Molecular Sciences 27:2657",
+        "doi": "10.3390/ijms27062657",
+        "required": false,
+        "reported_status": "HPUB",
+        "reported_ligand": "hexanoyl-CoA"
+      }
+    ]
+  }
+}
